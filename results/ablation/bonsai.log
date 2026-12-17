@@ -1,0 +1,84 @@
+version,splat_basic
+ref,bonsai,std,0,psnr 104.4 dB,max step 1,differing 0.0104 %
+ref,bonsai,std,12,psnr 105.4 dB,max step 1,differing 0.0073 %
+ref,bonsai,std,24,psnr 106.4 dB,max step 1,differing 0.0081 %
+ref,bonsai,std,36,psnr 106.1 dB,max step 1,differing 0.0074 %
+splat,bonsai,std,1559x1039,37,1.531,1.306,1.881
+stages,bonsai,std,entries 4.18M,project 0.123,scan 0.023,emit 0.199,sort 0.256,ranges 0.012,blend 0.924
+version,splat_1cull
+ref,bonsai,std,0,psnr 104.4 dB,max step 1,differing 0.0104 %
+ref,bonsai,std,12,psnr 105.4 dB,max step 1,differing 0.0073 %
+ref,bonsai,std,24,psnr 106.4 dB,max step 1,differing 0.0081 %
+ref,bonsai,std,36,psnr 106.1 dB,max step 1,differing 0.0074 %
+splat,bonsai,std,1559x1039,37,0.781,0.646,0.939
+stages,bonsai,std,entries 1.41M,project 0.181,scan 0.023,emit 0.063,sort 0.109,ranges 0.006,blend 0.405
+version,splat_2blocks
+ref,bonsai,std,0,psnr 104.0 dB,max step 1,differing 0.0105 %
+ref,bonsai,std,12,psnr 105.4 dB,max step 1,differing 0.0073 %
+ref,bonsai,std,24,psnr 106.4 dB,max step 1,differing 0.0082 %
+ref,bonsai,std,36,psnr 106.1 dB,max step 1,differing 0.0073 %
+splat,bonsai,std,1559x1039,37,0.709,0.599,0.849
+stages,bonsai,std,entries 1.41M,project 0.187,scan 0.023,emit 0.094,sort 0.109,ranges 0.006,blend 0.295
+version,splat_3sort
+ref,bonsai,std,0,psnr 103.7 dB,max step 1,differing 0.0329 %
+ref,bonsai,std,12,psnr 105.1 dB,max step 1,differing 0.0316 %
+ref,bonsai,std,24,psnr 105.9 dB,max step 1,differing 0.0339 %
+ref,bonsai,std,36,psnr 105.7 dB,max step 1,differing 0.0356 %
+splat,bonsai,std,1559x1039,37,0.699,0.605,0.825
+stages,bonsai,std,entries 1.41M,cull 0.050,depth sort 0.056,setup 0.195,emit 0.104,tile sort 0.046,blend 0.256
+version,splat_morton
+ref,bonsai,std,0,psnr 94.5 dB,max step 3,differing 0.0354 %
+ref,bonsai,std,12,psnr 95.0 dB,max step 2,differing 0.0353 %
+ref,bonsai,std,24,psnr 89.0 dB,max step 6,differing 0.0365 %
+ref,bonsai,std,36,psnr 99.9 dB,max step 1,differing 0.0372 %
+splat,bonsai,std,1559x1039,37,0.631,0.552,0.743
+stages,bonsai,std,entries 1.41M,cull 0.049,depth sort 0.056,setup 0.131,emit 0.103,tile sort 0.046,blend 0.254
+version,splat_4balance
+ref,bonsai,std,0,psnr 94.5 dB,max step 3,differing 0.0354 %
+ref,bonsai,std,12,psnr 95.0 dB,max step 2,differing 0.0353 %
+ref,bonsai,std,24,psnr 89.0 dB,max step 6,differing 0.0365 %
+ref,bonsai,std,36,psnr 99.9 dB,max step 1,differing 0.0372 %
+splat,bonsai,std,1559x1039,37,0.564,0.498,0.659
+stages,bonsai,std,entries 1.41M,cull 0.056,setup 0.102,depth sort 0.049,emit 0.066,tile sort 0.046,blend 0.251
+version,splat_final
+ref,bonsai,std,0,psnr 94.2 dB,max step 1,differing 0.3378 %
+ref,bonsai,std,12,psnr 92.7 dB,max step 1,differing 0.4033 %
+ref,bonsai,std,24,psnr 94.5 dB,max step 1,differing 0.3341 %
+ref,bonsai,std,36,psnr 94.0 dB,max step 1,differing 0.3645 %
+splat,bonsai,std,1559x1039,37,0.446,0.379,0.532
+stages,bonsai,std,entries 1.41M,cull 0.044,setup 0.073,depth sort 0.049,emit 0.063,tile sort 0.046,blend 0.175
+version,splat_basic
+ref,bonsai,4k,0,psnr 103.5 dB,max step 2,differing 0.0110 %
+ref,bonsai,4k,36,psnr 106.0 dB,max step 1,differing 0.0086 %
+splat,bonsai,4k,3840x2559,37,6.846,5.701,8.225
+stages,bonsai,4k,entries 19.04M,project 0.131,scan 0.024,emit 1.062,sort 1.913,ranges 0.091,blend 3.633
+version,splat_1cull
+ref,bonsai,4k,0,psnr 103.5 dB,max step 2,differing 0.0110 %
+ref,bonsai,4k,36,psnr 106.0 dB,max step 1,differing 0.0086 %
+splat,bonsai,4k,3840x2559,37,1.729,1.491,2.104
+stages,bonsai,4k,entries 4.37M,project 0.195,scan 0.023,emit 0.209,sort 0.277,ranges 0.013,blend 1.019
+version,splat_2blocks
+ref,bonsai,4k,0,psnr 103.3 dB,max step 2,differing 0.0111 %
+ref,bonsai,4k,36,psnr 106.0 dB,max step 1,differing 0.0086 %
+splat,bonsai,4k,3840x2559,37,1.596,1.329,2.164
+stages,bonsai,4k,entries 4.37M,project 0.213,scan 0.023,emit 0.385,sort 0.278,ranges 0.013,blend 0.690
+version,splat_3sort
+ref,bonsai,4k,0,psnr 103.1 dB,max step 2,differing 0.0342 %
+ref,bonsai,4k,36,psnr 105.6 dB,max step 1,differing 0.0354 %
+splat,bonsai,4k,3840x2559,37,1.419,1.211,1.991
+stages,bonsai,4k,entries 4.37M,cull 0.052,depth sort 0.057,setup 0.199,emit 0.393,tile sort 0.097,blend 0.625
+version,splat_morton
+ref,bonsai,4k,0,psnr 96.2 dB,max step 4,differing 0.0363 %
+ref,bonsai,4k,36,psnr 101.5 dB,max step 2,differing 0.0365 %
+splat,bonsai,4k,3840x2559,37,1.355,1.140,1.916
+stages,bonsai,4k,entries 4.37M,cull 0.052,depth sort 0.057,setup 0.138,emit 0.392,tile sort 0.097,blend 0.625
+version,splat_4balance
+ref,bonsai,4k,0,psnr 96.2 dB,max step 4,differing 0.0363 %
+ref,bonsai,4k,36,psnr 101.5 dB,max step 2,differing 0.0365 %
+splat,bonsai,4k,3840x2559,37,1.086,0.959,1.242
+stages,bonsai,4k,entries 4.37M,cull 0.056,setup 0.106,depth sort 0.049,emit 0.164,tile sort 0.096,blend 0.619
+version,splat_final
+ref,bonsai,4k,0,psnr 94.0 dB,max step 1,differing 0.3453 %
+ref,bonsai,4k,36,psnr 93.8 dB,max step 1,differing 0.3698 %
+splat,bonsai,4k,3840x2559,37,0.888,0.755,1.034
+stages,bonsai,4k,entries 4.37M,cull 0.044,setup 0.075,depth sort 0.049,emit 0.162,tile sort 0.096,blend 0.462

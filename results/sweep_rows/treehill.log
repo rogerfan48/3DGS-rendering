@@ -1,0 +1,72 @@
+version,splat_rows_1
+ref,treehill,std,0,psnr 91.8 dB,max step 1,differing 0.4496 %
+ref,treehill,std,6,psnr 92.9 dB,max step 1,differing 0.3926 %
+ref,treehill,std,11,psnr 92.7 dB,max step 1,differing 0.4006 %
+ref,treehill,std,17,psnr 93.7 dB,max step 1,differing 0.3471 %
+splat,treehill,std,1267x832,18,0.886,0.667,1.207
+stages,treehill,std,entries 1.93M,cull 0.092,setup 0.176,depth sort 0.065,emit 0.138,tile sort 0.066,blend 0.351
+version,splat_rows_2
+ref,treehill,std,0,psnr 91.8 dB,max step 1,differing 0.4496 %
+ref,treehill,std,6,psnr 92.9 dB,max step 1,differing 0.3926 %
+ref,treehill,std,11,psnr 92.7 dB,max step 1,differing 0.4006 %
+ref,treehill,std,17,psnr 93.7 dB,max step 1,differing 0.3471 %
+splat,treehill,std,1267x832,18,0.821,0.630,1.136
+stages,treehill,std,entries 1.93M,cull 0.092,setup 0.169,depth sort 0.066,emit 0.080,tile sort 0.066,blend 0.352
+version,splat_rows_4
+ref,treehill,std,0,psnr 91.8 dB,max step 1,differing 0.4496 %
+ref,treehill,std,6,psnr 92.9 dB,max step 1,differing 0.3926 %
+ref,treehill,std,11,psnr 92.7 dB,max step 1,differing 0.4006 %
+ref,treehill,std,17,psnr 93.7 dB,max step 1,differing 0.3471 %
+splat,treehill,std,1267x832,18,0.813,0.613,1.117
+stages,treehill,std,entries 1.93M,cull 0.092,setup 0.168,depth sort 0.065,emit 0.076,tile sort 0.066,blend 0.351
+version,splat_rows_8
+ref,treehill,std,0,psnr 91.8 dB,max step 1,differing 0.4496 %
+ref,treehill,std,6,psnr 92.9 dB,max step 1,differing 0.3926 %
+ref,treehill,std,11,psnr 92.7 dB,max step 1,differing 0.4006 %
+ref,treehill,std,17,psnr 93.7 dB,max step 1,differing 0.3471 %
+splat,treehill,std,1267x832,18,0.813,0.623,1.123
+stages,treehill,std,entries 1.93M,cull 0.092,setup 0.167,depth sort 0.065,emit 0.077,tile sort 0.066,blend 0.352
+version,splat_rows_16
+ref,treehill,std,0,psnr 91.8 dB,max step 1,differing 0.4496 %
+ref,treehill,std,6,psnr 92.9 dB,max step 1,differing 0.3926 %
+ref,treehill,std,11,psnr 92.7 dB,max step 1,differing 0.4006 %
+ref,treehill,std,17,psnr 93.7 dB,max step 1,differing 0.3471 %
+splat,treehill,std,1267x832,18,0.815,0.616,1.122
+stages,treehill,std,entries 1.93M,cull 0.092,setup 0.166,depth sort 0.065,emit 0.078,tile sort 0.066,blend 0.352
+version,splat_rows_32
+ref,treehill,std,0,psnr 91.8 dB,max step 1,differing 0.4496 %
+ref,treehill,std,6,psnr 92.9 dB,max step 1,differing 0.3926 %
+ref,treehill,std,11,psnr 92.7 dB,max step 1,differing 0.4006 %
+ref,treehill,std,17,psnr 93.7 dB,max step 1,differing 0.3471 %
+splat,treehill,std,1267x832,18,0.824,0.621,1.131
+stages,treehill,std,entries 1.93M,cull 0.092,setup 0.167,depth sort 0.065,emit 0.085,tile sort 0.066,blend 0.356
+version,splat_rows_1
+ref,treehill,4k,0,psnr 91.1 dB,max step 3,differing 0.4586 %
+ref,treehill,4k,17,psnr 93.1 dB,max step 2,differing 0.3744 %
+splat,treehill,4k,3840x2520,18,1.231,1.120,1.350
+stages,treehill,4k,entries 5.44M,cull 0.092,setup 0.185,depth sort 0.065,emit 0.212,tile sort 0.130,blend 0.553
+version,splat_rows_2
+ref,treehill,4k,0,psnr 91.1 dB,max step 3,differing 0.4586 %
+ref,treehill,4k,17,psnr 93.1 dB,max step 2,differing 0.3744 %
+splat,treehill,4k,3840x2520,18,1.189,1.064,1.342
+stages,treehill,4k,entries 5.44M,cull 0.092,setup 0.173,depth sort 0.065,emit 0.179,tile sort 0.130,blend 0.554
+version,splat_rows_4
+ref,treehill,4k,0,psnr 91.1 dB,max step 3,differing 0.4586 %
+ref,treehill,4k,17,psnr 93.1 dB,max step 2,differing 0.3744 %
+splat,treehill,4k,3840x2520,18,1.191,1.056,1.359
+stages,treehill,4k,entries 5.44M,cull 0.092,setup 0.170,depth sort 0.065,emit 0.184,tile sort 0.130,blend 0.555
+version,splat_rows_8
+ref,treehill,4k,0,psnr 91.1 dB,max step 3,differing 0.4586 %
+ref,treehill,4k,17,psnr 93.1 dB,max step 2,differing 0.3744 %
+splat,treehill,4k,3840x2520,18,1.196,1.064,1.358
+stages,treehill,4k,entries 5.44M,cull 0.093,setup 0.170,depth sort 0.065,emit 0.190,tile sort 0.130,blend 0.555
+version,splat_rows_16
+ref,treehill,4k,0,psnr 91.1 dB,max step 3,differing 0.4586 %
+ref,treehill,4k,17,psnr 93.1 dB,max step 2,differing 0.3744 %
+splat,treehill,4k,3840x2520,18,1.202,1.065,1.366
+stages,treehill,4k,entries 5.44M,cull 0.092,setup 0.170,depth sort 0.065,emit 0.193,tile sort 0.130,blend 0.556
+version,splat_rows_32
+ref,treehill,4k,0,psnr 91.1 dB,max step 3,differing 0.4586 %
+ref,treehill,4k,17,psnr 93.1 dB,max step 2,differing 0.3744 %
+splat,treehill,4k,3840x2520,18,1.215,1.103,1.362
+stages,treehill,4k,entries 5.44M,cull 0.093,setup 0.171,depth sort 0.065,emit 0.205,tile sort 0.130,blend 0.557

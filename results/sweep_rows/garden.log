@@ -1,0 +1,72 @@
+version,splat_rows_1
+ref,garden,std,0,psnr 93.1 dB,max step 1,differing 0.3396 %
+ref,garden,std,8,psnr 93.3 dB,max step 1,differing 0.3417 %
+ref,garden,std,15,psnr 94.1 dB,max step 1,differing 0.3153 %
+ref,garden,std,23,psnr 93.9 dB,max step 1,differing 0.3240 %
+splat,garden,std,1297x840,24,1.350,1.169,1.595
+stages,garden,std,entries 3.40M,cull 0.143,setup 0.363,depth sort 0.099,emit 0.241,tile sort 0.093,blend 0.416
+version,splat_rows_2
+ref,garden,std,0,psnr 93.1 dB,max step 1,differing 0.3396 %
+ref,garden,std,8,psnr 93.3 dB,max step 1,differing 0.3417 %
+ref,garden,std,15,psnr 94.1 dB,max step 1,differing 0.3153 %
+ref,garden,std,23,psnr 93.9 dB,max step 1,differing 0.3240 %
+splat,garden,std,1297x840,24,1.253,1.116,1.489
+stages,garden,std,entries 3.40M,cull 0.142,setup 0.355,depth sort 0.098,emit 0.152,tile sort 0.093,blend 0.418
+version,splat_rows_4
+ref,garden,std,0,psnr 93.1 dB,max step 1,differing 0.3396 %
+ref,garden,std,8,psnr 93.3 dB,max step 1,differing 0.3417 %
+ref,garden,std,15,psnr 94.1 dB,max step 1,differing 0.3153 %
+ref,garden,std,23,psnr 93.9 dB,max step 1,differing 0.3240 %
+splat,garden,std,1297x840,24,1.245,1.089,1.504
+stages,garden,std,entries 3.40M,cull 0.141,setup 0.353,depth sort 0.098,emit 0.147,tile sort 0.093,blend 0.417
+version,splat_rows_8
+ref,garden,std,0,psnr 93.1 dB,max step 1,differing 0.3396 %
+ref,garden,std,8,psnr 93.3 dB,max step 1,differing 0.3417 %
+ref,garden,std,15,psnr 94.1 dB,max step 1,differing 0.3153 %
+ref,garden,std,23,psnr 93.9 dB,max step 1,differing 0.3240 %
+splat,garden,std,1297x840,24,1.241,1.087,1.478
+stages,garden,std,entries 3.40M,cull 0.142,setup 0.350,depth sort 0.098,emit 0.148,tile sort 0.093,blend 0.418
+version,splat_rows_16
+ref,garden,std,0,psnr 93.1 dB,max step 1,differing 0.3396 %
+ref,garden,std,8,psnr 93.3 dB,max step 1,differing 0.3417 %
+ref,garden,std,15,psnr 94.1 dB,max step 1,differing 0.3153 %
+ref,garden,std,23,psnr 93.9 dB,max step 1,differing 0.3240 %
+splat,garden,std,1297x840,24,1.246,1.095,1.486
+stages,garden,std,entries 3.40M,cull 0.143,setup 0.351,depth sort 0.098,emit 0.151,tile sort 0.093,blend 0.419
+version,splat_rows_32
+ref,garden,std,0,psnr 93.1 dB,max step 1,differing 0.3396 %
+ref,garden,std,8,psnr 93.3 dB,max step 1,differing 0.3417 %
+ref,garden,std,15,psnr 94.1 dB,max step 1,differing 0.3153 %
+ref,garden,std,23,psnr 93.9 dB,max step 1,differing 0.3240 %
+splat,garden,std,1297x840,24,1.249,1.086,1.489
+stages,garden,std,entries 3.40M,cull 0.143,setup 0.352,depth sort 0.098,emit 0.153,tile sort 0.093,blend 0.416
+version,splat_rows_1
+ref,garden,4k,0,psnr 92.1 dB,max step 3,differing 0.3789 %
+ref,garden,4k,23,psnr 92.7 dB,max step 1,differing 0.3666 %
+splat,garden,4k,3840x2488,24,1.816,1.653,2.054
+stages,garden,4k,entries 7.50M,cull 0.141,setup 0.367,depth sort 0.098,emit 0.352,tile sort 0.179,blend 0.683
+version,splat_rows_2
+ref,garden,4k,0,psnr 92.1 dB,max step 3,differing 0.3789 %
+ref,garden,4k,23,psnr 92.7 dB,max step 1,differing 0.3666 %
+splat,garden,4k,3840x2488,24,1.679,1.531,1.893
+stages,garden,4k,entries 7.50M,cull 0.141,setup 0.357,depth sort 0.098,emit 0.223,tile sort 0.179,blend 0.685
+version,splat_rows_4
+ref,garden,4k,0,psnr 92.1 dB,max step 3,differing 0.3789 %
+ref,garden,4k,23,psnr 92.7 dB,max step 1,differing 0.3666 %
+splat,garden,4k,3840x2488,24,1.649,1.492,1.874
+stages,garden,4k,entries 7.50M,cull 0.140,setup 0.355,depth sort 0.098,emit 0.196,tile sort 0.179,blend 0.686
+version,splat_rows_8
+ref,garden,4k,0,psnr 92.1 dB,max step 3,differing 0.3789 %
+ref,garden,4k,23,psnr 92.7 dB,max step 1,differing 0.3666 %
+splat,garden,4k,3840x2488,24,1.651,1.500,1.875
+stages,garden,4k,entries 7.50M,cull 0.140,setup 0.354,depth sort 0.098,emit 0.200,tile sort 0.180,blend 0.684
+version,splat_rows_16
+ref,garden,4k,0,psnr 92.1 dB,max step 3,differing 0.3789 %
+ref,garden,4k,23,psnr 92.7 dB,max step 1,differing 0.3666 %
+splat,garden,4k,3840x2488,24,1.659,1.510,1.868
+stages,garden,4k,entries 7.50M,cull 0.141,setup 0.352,depth sort 0.097,emit 0.210,tile sort 0.179,blend 0.684
+version,splat_rows_32
+ref,garden,4k,0,psnr 92.1 dB,max step 3,differing 0.3789 %
+ref,garden,4k,23,psnr 92.7 dB,max step 1,differing 0.3666 %
+splat,garden,4k,3840x2488,24,1.672,1.521,1.880
+stages,garden,4k,entries 7.50M,cull 0.141,setup 0.353,depth sort 0.098,emit 0.221,tile sort 0.179,blend 0.684

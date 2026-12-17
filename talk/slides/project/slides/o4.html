@@ -1,0 +1,29 @@
+<section id="o4" lang="zh-Hant" class="soft" >
+<h2>優化 4：實際場景的結果</h2>
+<img class="pin" src="/_blob/79470352d2842d31c6e6eef29a493cce"  alt="檔案原本的順序，顏色混雜" style="left:128px;top:206px;width:560px;height:560px;object-fit:cover;">
+<img class="pin" src="/_blob/56e9dfb3be49be88e851f631b702fdca"  alt="Morton 順序，相鄰的點顏色相同" style="left:720px;top:206px;width:560px;height:560px;object-fit:cover;">
+<p class="lab strong" style="left:128px;top:774px;width:400px;">檔案原本的順序</p>
+<p class="lab strong" style="left:720px;top:774px;width:400px;">Morton 順序</p>
+<p class="pin " style="left:1320px;top:206px;width:472px;font-size:29px;">garden 場景俯視圖，每個點是一個高斯球。</p>
+<p class="pin " style="left:1320px;top:330px;width:472px;font-size:29px;">顏色代表它在記憶體中的位置：</p>
+<div class="pin" style="left:1320px;top:440px;width:472px;height:28px;border:1px solid #A9B09F;background:linear-gradient(90deg,#3B4FD8,#4FC1C6,#F7E463,#E8452C,#FAFBF6);"></div>
+<p class="lab mute" style="left:1320px;top:476px;width:100px;">前段</p>
+<p class="lab mute r" style="left:1692px;top:476px;width:100px;">後段</p>
+<p class="pin " style="left:1320px;top:560px;width:472px;font-size:29px;">重排後同色成塊，相鄰的點存在一起。只在載入時做一次。</p>
+<div class="box" style="left:128px;top:872px;width:1664px;height:124px;"></div>
+<p class="big" style="left:160px;top:884px;width:300px;font-size:76px;">−8%</p>
+<p class="lab mute" style="left:470px;top:892px;width:110px;">加入前</p>
+<p class="lab mute" style="left:470px;top:942px;width:110px;">加入後</p>
+<div class="pin" style="left:590px;top:894px;width:667.1px;height:32px;background:#A9B09F;border-radius:0 5px 5px 0;"></div>
+<p class="lab strong" style="left:1269.1px;top:893.0px;width:143.4px;">1.94 ms</p>
+<div class="pin" style="left:590px;top:944px;width:615.9px;height:32px;background:#257DE0;border-radius:0 5px 5px 0;"></div>
+<p class="lab strong" style="left:1217.9px;top:943.0px;width:143.4px;">1.79 ms</p>
+<p class="lab strong on c" style="left:1672px;top:909px;width:92px;font-size:28px;line-height:50px;border-radius:8px;background:#2F7D48;">效果</p>
+<p class="lab mute r" style="left:1048px;top:126px;width:140px;font-size:24px;">改動的步驟</p>
+<p class="lab c strong on" style="left:1202px;top:120px;width:110px;font-size:24px;line-height:46px;border-radius:8px;background:#257DE0;">Project</p>
+<p class="lab c mute" style="left:1320px;top:120px;width:110px;font-size:24px;line-height:46px;border-radius:8px;background:#D3DAC6;">Emit</p>
+<p class="lab c mute" style="left:1438px;top:120px;width:110px;font-size:24px;line-height:46px;border-radius:8px;background:#D3DAC6;">Sort</p>
+<p class="lab c mute" style="left:1556px;top:120px;width:110px;font-size:24px;line-height:46px;border-radius:8px;background:#D3DAC6;">Ranges</p>
+<p class="lab c mute" style="left:1674px;top:120px;width:110px;font-size:24px;line-height:46px;border-radius:8px;background:#D3DAC6;">Blend</p>
+<div class="pg"></div>
+</section>

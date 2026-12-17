@@ -1,0 +1,27 @@
+diff --git a/csrc/cuda_rasterizer/render.cu b/csrc/cuda_rasterizer/render.cu
+index 990965e..034a4c0 100644
+--- a/csrc/cuda_rasterizer/render.cu
++++ b/csrc/cuda_rasterizer/render.cu
+@@ -277,11 +277,11 @@ __global__ void renderCUDA(
+ 		{
+ 			offset = point_id + 3;
+ 		}
+-		else if ((lane & 4) == 0 && point_id + 1 < range.y)
++		else if ((lane & 4) == 0 && point_id < range.y)
+ 		{
+ 			offset = point_list[point_id + 0];
+ 		}
+-		else if (point_id + 2 < range.y)
++		else if ((lane & 4) != 0 && point_id + 1 < range.y)
+ 		{
+ 			offset = point_list[point_id + 1];
+ 		}
+@@ -537,6 +537,8 @@ __global__ void renderCUDA(
+ 			{
+ 				int pix_x = blockIdx.x * BLOCK_X + threadIdx.x * THREAD_X + j;
+ 				int pix_y = blockIdx.y * BLOCK_Y + threadIdx.y * THREAD_Y + i;
++				if (pix_x >= width || pix_y >= height)
++					continue;
+ 				int pix_id = width * pix_y + pix_x;
+ 				out_color[pix_id].x = encode(bg_color.x);
+ 				out_color[pix_id].y = encode(bg_color.y);

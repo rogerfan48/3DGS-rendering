@@ -1,0 +1,72 @@
+version,splat_rows_1
+ref,train,std,0,psnr 93.3 dB,max step 2,differing 0.3467 %
+ref,train,std,12,psnr 94.4 dB,max step 2,differing 0.3242 %
+ref,train,std,25,psnr 94.2 dB,max step 1,differing 0.3132 %
+ref,train,std,37,psnr 92.9 dB,max step 1,differing 0.3504 %
+splat,train,std,1600x890,38,0.808,0.488,1.456
+stages,train,std,entries 2.25M,cull 0.048,setup 0.130,depth sort 0.061,emit 0.132,tile sort 0.072,blend 0.370
+version,splat_rows_2
+ref,train,std,0,psnr 93.3 dB,max step 2,differing 0.3467 %
+ref,train,std,12,psnr 94.4 dB,max step 2,differing 0.3242 %
+ref,train,std,25,psnr 94.2 dB,max step 1,differing 0.3132 %
+ref,train,std,37,psnr 92.9 dB,max step 1,differing 0.3504 %
+splat,train,std,1600x890,38,0.756,0.449,1.395
+stages,train,std,entries 2.25M,cull 0.047,setup 0.119,depth sort 0.061,emit 0.090,tile sort 0.073,blend 0.371
+version,splat_rows_4
+ref,train,std,0,psnr 93.3 dB,max step 2,differing 0.3467 %
+ref,train,std,12,psnr 94.4 dB,max step 2,differing 0.3242 %
+ref,train,std,25,psnr 94.2 dB,max step 1,differing 0.3132 %
+ref,train,std,37,psnr 92.9 dB,max step 1,differing 0.3504 %
+splat,train,std,1600x890,38,0.754,0.462,1.374
+stages,train,std,entries 2.25M,cull 0.048,setup 0.116,depth sort 0.061,emit 0.092,tile sort 0.072,blend 0.371
+version,splat_rows_8
+ref,train,std,0,psnr 93.3 dB,max step 2,differing 0.3467 %
+ref,train,std,12,psnr 94.4 dB,max step 2,differing 0.3242 %
+ref,train,std,25,psnr 94.2 dB,max step 1,differing 0.3132 %
+ref,train,std,37,psnr 92.9 dB,max step 1,differing 0.3504 %
+splat,train,std,1600x890,38,0.757,0.459,1.373
+stages,train,std,entries 2.25M,cull 0.048,setup 0.114,depth sort 0.061,emit 0.093,tile sort 0.073,blend 0.370
+version,splat_rows_16
+ref,train,std,0,psnr 93.3 dB,max step 2,differing 0.3467 %
+ref,train,std,12,psnr 94.4 dB,max step 2,differing 0.3242 %
+ref,train,std,25,psnr 94.2 dB,max step 1,differing 0.3132 %
+ref,train,std,37,psnr 92.9 dB,max step 1,differing 0.3504 %
+splat,train,std,1600x890,38,0.756,0.468,1.389
+stages,train,std,entries 2.25M,cull 0.049,setup 0.114,depth sort 0.061,emit 0.095,tile sort 0.073,blend 0.370
+version,splat_rows_32
+ref,train,std,0,psnr 93.3 dB,max step 2,differing 0.3467 %
+ref,train,std,12,psnr 94.4 dB,max step 2,differing 0.3242 %
+ref,train,std,25,psnr 94.2 dB,max step 1,differing 0.3132 %
+ref,train,std,37,psnr 92.9 dB,max step 1,differing 0.3504 %
+splat,train,std,1600x890,38,0.771,0.477,1.407
+stages,train,std,entries 2.25M,cull 0.048,setup 0.116,depth sort 0.061,emit 0.106,tile sort 0.073,blend 0.374
+version,splat_rows_1
+ref,train,4k,0,psnr 93.6 dB,max step 1,differing 0.3501 %
+ref,train,4k,37,psnr 93.0 dB,max step 1,differing 0.3608 %
+splat,train,4k,3840x2137,38,1.211,0.982,1.502
+stages,train,4k,entries 6.71M,cull 0.048,setup 0.138,depth sort 0.061,emit 0.258,tile sort 0.157,blend 0.555
+version,splat_rows_2
+ref,train,4k,0,psnr 93.6 dB,max step 1,differing 0.3501 %
+ref,train,4k,37,psnr 93.0 dB,max step 1,differing 0.3608 %
+splat,train,4k,3840x2137,38,1.213,0.975,1.527
+stages,train,4k,entries 6.71M,cull 0.050,setup 0.127,depth sort 0.061,emit 0.270,tile sort 0.157,blend 0.556
+version,splat_rows_4
+ref,train,4k,0,psnr 93.6 dB,max step 1,differing 0.3501 %
+ref,train,4k,37,psnr 93.0 dB,max step 1,differing 0.3608 %
+splat,train,4k,3840x2137,38,1.215,0.967,1.538
+stages,train,4k,entries 6.71M,cull 0.049,setup 0.121,depth sort 0.061,emit 0.276,tile sort 0.157,blend 0.557
+version,splat_rows_8
+ref,train,4k,0,psnr 93.6 dB,max step 1,differing 0.3501 %
+ref,train,4k,37,psnr 93.0 dB,max step 1,differing 0.3608 %
+splat,train,4k,3840x2137,38,1.222,0.974,1.532
+stages,train,4k,entries 6.71M,cull 0.048,setup 0.120,depth sort 0.061,emit 0.284,tile sort 0.157,blend 0.559
+version,splat_rows_16
+ref,train,4k,0,psnr 93.6 dB,max step 1,differing 0.3501 %
+ref,train,4k,37,psnr 93.0 dB,max step 1,differing 0.3608 %
+splat,train,4k,3840x2137,38,1.224,0.980,1.530
+stages,train,4k,entries 6.71M,cull 0.048,setup 0.119,depth sort 0.061,emit 0.287,tile sort 0.158,blend 0.557
+version,splat_rows_32
+ref,train,4k,0,psnr 93.6 dB,max step 1,differing 0.3501 %
+ref,train,4k,37,psnr 93.0 dB,max step 1,differing 0.3608 %
+splat,train,4k,3840x2137,38,1.237,0.992,1.541
+stages,train,4k,entries 6.71M,cull 0.048,setup 0.122,depth sort 0.061,emit 0.297,tile sort 0.157,blend 0.558

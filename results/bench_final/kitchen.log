@@ -1,0 +1,33 @@
+GPU-e4b05f12-16d4-caa3-77ac-4219babd6c49
+official,kitchen,std,1558x1039,35,3.176,2.769,3.652
+psnr,gsplat,kitchen,std,0,63.4
+psnr,gsplat,kitchen,std,11,63.7
+psnr,gsplat,kitchen,std,23,68.1
+psnr,gsplat,kitchen,std,34,64.8
+gsplat,kitchen,std,1558x1039,35,2.525,2.153,2.743
+num_vertex = 1852335
+psnr,flashgs,kitchen,std,0,49.0
+psnr,flashgs,kitchen,std,11,49.4
+psnr,flashgs,kitchen,std,23,50.6
+psnr,flashgs,kitchen,std,34,50.3
+flashgs,kitchen,std,1558x1039,35,1.390,1.124,1.644
+ref,kitchen,std,0,psnr 95.2 dB,max step 1,differing 0.2762 %
+ref,kitchen,std,11,psnr 94.9 dB,max step 1,differing 0.2796 %
+ref,kitchen,std,23,psnr 95.7 dB,max step 1,differing 0.2724 %
+ref,kitchen,std,34,psnr 95.6 dB,max step 1,differing 0.2756 %
+splat,kitchen,std,1558x1039,35,0.849,0.703,0.924
+stages,kitchen,std,entries 3.09M,cull 0.068,setup 0.215,depth sort 0.070,emit 0.115,tile sort 0.087,blend 0.296
+2385 MHz, 45
+official,kitchen,4k,3840x2562,35,11.161,9.250,13.191
+psnr,gsplat,kitchen,4k,0,63.1
+psnr,gsplat,kitchen,4k,34,64.1
+gsplat,kitchen,4k,3840x2562,35,5.998,5.516,7.036
+num_vertex = 1852335
+psnr,flashgs,kitchen,4k,0,50.2
+psnr,flashgs,kitchen,4k,34,51.5
+flashgs,kitchen,4k,3840x2562,35,2.384,2.109,2.599
+ref,kitchen,4k,0,psnr 95.0 dB,max step 1,differing 0.2860 %
+ref,kitchen,4k,34,psnr 95.2 dB,max step 2,differing 0.2824 %
+splat,kitchen,4k,3840x2562,35,1.578,1.469,1.706
+stages,kitchen,4k,entries 8.11M,cull 0.069,setup 0.220,depth sort 0.070,emit 0.218,tile sort 0.198,blend 0.809
+2400 MHz, 45

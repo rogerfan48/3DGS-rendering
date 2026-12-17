@@ -1,0 +1,33 @@
+GPU-a25618af-0770-0868-43f9-5049ed763628
+official,playroom,std,1264x832,29,2.049,1.061,3.144
+psnr,gsplat,playroom,std,0,62.4
+psnr,gsplat,playroom,std,9,63.6
+psnr,gsplat,playroom,std,19,66.7
+psnr,gsplat,playroom,std,28,64.2
+gsplat,playroom,std,1264x832,29,1.327,0.796,2.175
+num_vertex = 2546116
+psnr,flashgs,playroom,std,0,51.0
+psnr,flashgs,playroom,std,9,50.5
+psnr,flashgs,playroom,std,19,50.6
+psnr,flashgs,playroom,std,28,52.1
+flashgs,playroom,std,1264x832,29,0.692,0.311,1.450
+ref,playroom,std,0,psnr 94.0 dB,max step 1,differing 0.3583 %
+ref,playroom,std,9,psnr 93.8 dB,max step 1,differing 0.3577 %
+ref,playroom,std,19,psnr 95.1 dB,max step 1,differing 0.3055 %
+ref,playroom,std,28,psnr 95.4 dB,max step 1,differing 0.2834 %
+splat,playroom,std,1264x832,29,0.468,0.290,0.779
+stages,playroom,std,entries 1.26M,cull 0.056,setup 0.061,depth sort 0.046,emit 0.059,tile sort 0.044,blend 0.209
+2595 MHz, 49
+official,playroom,4k,3840x2528,29,10.981,6.064,14.794
+psnr,gsplat,playroom,4k,0,62.1
+psnr,gsplat,playroom,4k,28,64.1
+gsplat,playroom,4k,3840x2528,29,4.293,2.575,6.672
+num_vertex = 2546116
+psnr,flashgs,playroom,4k,0,52.0
+psnr,flashgs,playroom,4k,28,52.5
+flashgs,playroom,4k,3840x2528,29,1.326,0.718,2.080
+ref,playroom,4k,0,psnr 93.8 dB,max step 1,differing 0.3642 %
+ref,playroom,4k,28,psnr 95.3 dB,max step 1,differing 0.2856 %
+splat,playroom,4k,3840x2528,29,1.067,0.825,1.396
+stages,playroom,4k,entries 5.27M,cull 0.059,setup 0.071,depth sort 0.046,emit 0.191,tile sort 0.113,blend 0.594
+2917 MHz, 50

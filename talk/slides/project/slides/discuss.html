@@ -1,0 +1,10 @@
+<section id="discuss" lang="zh-Hant" class="soft" >
+<h2>討論</h2>
+<h3 class="pin" style="left:128px;top:210px;width:1600px;">試過但沒有採用</h3>
+<table class="pin tall" style="left:128px;top:270px;width:1664px;"><tr><th style="width:34%">做法</th><th>結果</th></tr>
+<tr><td>剔除被遮住的高斯球</td><td>tile 不透明後，後面的高斯球只占 3% 到 19%，而且需要多次渲染</td></tr>
+<tr><td>tile 編號從 32-bit 縮成 16-bit</td><td>排序變快，寫入配對變慢，總時間沒有縮短</td></tr></table>
+<h3 class="pin" style="left:128px;top:620px;width:1600px;">限制</h3>
+<ul class="pin" style="left:128px;top:676px;width:1664px;"><li>只處理渲染，不包含訓練。</li><li>只在 RTX 5090 上測試。</li><li>影像並非每個 bit 相同：最多 0.5% 的顏色值不同，差距最多 3 階（0–255），來自浮點數捨入與 16-bit 顏色。</li></ul>
+<div class="pg"></div>
+</section>

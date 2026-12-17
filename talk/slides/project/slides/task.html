@@ -1,0 +1,20 @@
+<section id="task" lang="zh-Hant">
+<h2>題目定義</h2>
+<p class="pin " style="left:128px;top:206px;width:1664px;font-size:40px;"><b>同一張影像，一張 GPU 能多快畫出來？</b></p>
+<div class="box" style="left:128px;top:310px;width:392px;height:236px;"></div>
+<h3 class="pin" style="left:156px;top:334px;width:336px;">輸入</h3>
+<p class="pin " style="left:156px;top:392px;width:336px;font-size:28px;">3DGS 場景檔（100 萬到 600 萬個高斯球）與相機位置</p>
+<div class="box" style="left:552px;top:310px;width:392px;height:236px;"></div>
+<h3 class="pin" style="left:580px;top:334px;width:336px;">輸出</h3>
+<p class="pin " style="left:580px;top:392px;width:336px;font-size:28px;">相機看到的影像</p>
+<div class="box" style="left:976px;top:310px;width:392px;height:236px;"></div>
+<h3 class="pin" style="left:1004px;top:334px;width:336px;">條件</h3>
+<p class="pin " style="left:1004px;top:392px;width:336px;font-size:28px;">影像與官方程式一致</p>
+<div class="box" style="left:1400px;top:310px;width:392px;height:236px;"></div>
+<h3 class="pin" style="left:1428px;top:334px;width:336px;">分數</h3>
+<p class="pin " style="left:1428px;top:392px;width:336px;font-size:28px;">畫一張影像的時間（ms）</p>
+<table class="pin" style="left:128px;top:596px;width:1664px;"><tr><th style="width:20%">比較對象</th><th style="width:22%">出處</th><th>說明</th></tr>
+<tr><td>官方程式</td><td>SIGGRAPH 2023</td><td>3DGS 原作者的 CUDA 實作，作為影像的比較基準</td></tr><tr><td>gsplat 1.5.3</td><td>開源函式庫</td><td>目前最常用的 3DGS 函式庫</td></tr><tr><td>FlashGS</td><td>CVPR 2025</td><td>專門加速 3DGS 渲染</td></tr></table>
+<p class="small" style="left:128px;top:944px;width:1560px;">測試：論文的 13 個標準場景與測試視角，4K 與論文解析度（100–160 萬像素）；GPU 為 RTX 5090。</p>
+<div class="pg"></div>
+</section>

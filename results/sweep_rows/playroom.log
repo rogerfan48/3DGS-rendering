@@ -1,0 +1,72 @@
+version,splat_rows_1
+ref,playroom,std,0,psnr 94.0 dB,max step 1,differing 0.3583 %
+ref,playroom,std,9,psnr 93.8 dB,max step 1,differing 0.3577 %
+ref,playroom,std,19,psnr 95.1 dB,max step 1,differing 0.3055 %
+ref,playroom,std,28,psnr 95.4 dB,max step 1,differing 0.2834 %
+splat,playroom,std,1264x832,29,0.500,0.288,0.857
+stages,playroom,std,entries 1.26M,cull 0.057,setup 0.074,depth sort 0.046,emit 0.081,tile sort 0.044,blend 0.208
+version,splat_rows_2
+ref,playroom,std,0,psnr 94.0 dB,max step 1,differing 0.3583 %
+ref,playroom,std,9,psnr 93.8 dB,max step 1,differing 0.3577 %
+ref,playroom,std,19,psnr 95.1 dB,max step 1,differing 0.3055 %
+ref,playroom,std,28,psnr 95.4 dB,max step 1,differing 0.2834 %
+splat,playroom,std,1264x832,29,0.473,0.283,0.780
+stages,playroom,std,entries 1.26M,cull 0.056,setup 0.064,depth sort 0.045,emit 0.063,tile sort 0.044,blend 0.206
+version,splat_rows_4
+ref,playroom,std,0,psnr 94.0 dB,max step 1,differing 0.3583 %
+ref,playroom,std,9,psnr 93.8 dB,max step 1,differing 0.3577 %
+ref,playroom,std,19,psnr 95.1 dB,max step 1,differing 0.3055 %
+ref,playroom,std,28,psnr 95.4 dB,max step 1,differing 0.2834 %
+splat,playroom,std,1264x832,29,0.469,0.283,0.773
+stages,playroom,std,entries 1.26M,cull 0.058,setup 0.061,depth sort 0.046,emit 0.058,tile sort 0.044,blend 0.205
+version,splat_rows_8
+ref,playroom,std,0,psnr 94.0 dB,max step 1,differing 0.3583 %
+ref,playroom,std,9,psnr 93.8 dB,max step 1,differing 0.3577 %
+ref,playroom,std,19,psnr 95.1 dB,max step 1,differing 0.3055 %
+ref,playroom,std,28,psnr 95.4 dB,max step 1,differing 0.2834 %
+splat,playroom,std,1264x832,29,0.467,0.291,0.778
+stages,playroom,std,entries 1.26M,cull 0.057,setup 0.061,depth sort 0.045,emit 0.059,tile sort 0.045,blend 0.204
+version,splat_rows_16
+ref,playroom,std,0,psnr 94.0 dB,max step 1,differing 0.3583 %
+ref,playroom,std,9,psnr 93.8 dB,max step 1,differing 0.3577 %
+ref,playroom,std,19,psnr 95.1 dB,max step 1,differing 0.3055 %
+ref,playroom,std,28,psnr 95.4 dB,max step 1,differing 0.2834 %
+splat,playroom,std,1264x832,29,0.467,0.282,0.768
+stages,playroom,std,entries 1.26M,cull 0.057,setup 0.060,depth sort 0.045,emit 0.060,tile sort 0.044,blend 0.206
+version,splat_rows_32
+ref,playroom,std,0,psnr 94.0 dB,max step 1,differing 0.3583 %
+ref,playroom,std,9,psnr 93.8 dB,max step 1,differing 0.3577 %
+ref,playroom,std,19,psnr 95.1 dB,max step 1,differing 0.3055 %
+ref,playroom,std,28,psnr 95.4 dB,max step 1,differing 0.2834 %
+splat,playroom,std,1264x832,29,0.476,0.287,0.790
+stages,playroom,std,entries 1.26M,cull 0.056,setup 0.061,depth sort 0.046,emit 0.068,tile sort 0.044,blend 0.206
+version,splat_rows_1
+ref,playroom,4k,0,psnr 93.8 dB,max step 1,differing 0.3642 %
+ref,playroom,4k,28,psnr 95.3 dB,max step 1,differing 0.2856 %
+splat,playroom,4k,3840x2528,29,1.078,0.824,1.460
+stages,playroom,4k,entries 5.27M,cull 0.059,setup 0.082,depth sort 0.046,emit 0.187,tile sort 0.113,blend 0.592
+version,splat_rows_2
+ref,playroom,4k,0,psnr 93.8 dB,max step 1,differing 0.3642 %
+ref,playroom,4k,28,psnr 95.3 dB,max step 1,differing 0.2856 %
+splat,playroom,4k,3840x2528,29,1.069,0.822,1.412
+stages,playroom,4k,entries 5.27M,cull 0.059,setup 0.076,depth sort 0.046,emit 0.184,tile sort 0.114,blend 0.592
+version,splat_rows_4
+ref,playroom,4k,0,psnr 93.8 dB,max step 1,differing 0.3642 %
+ref,playroom,4k,28,psnr 95.3 dB,max step 1,differing 0.2856 %
+splat,playroom,4k,3840x2528,29,1.067,0.825,1.391
+stages,playroom,4k,entries 5.27M,cull 0.060,setup 0.070,depth sort 0.046,emit 0.186,tile sort 0.114,blend 0.593
+version,splat_rows_8
+ref,playroom,4k,0,psnr 93.8 dB,max step 1,differing 0.3642 %
+ref,playroom,4k,28,psnr 95.3 dB,max step 1,differing 0.2856 %
+splat,playroom,4k,3840x2528,29,1.070,0.825,1.402
+stages,playroom,4k,entries 5.27M,cull 0.058,setup 0.068,depth sort 0.046,emit 0.196,tile sort 0.113,blend 0.592
+version,splat_rows_16
+ref,playroom,4k,0,psnr 93.8 dB,max step 1,differing 0.3642 %
+ref,playroom,4k,28,psnr 95.3 dB,max step 1,differing 0.2856 %
+splat,playroom,4k,3840x2528,29,1.076,0.832,1.403
+stages,playroom,4k,entries 5.27M,cull 0.058,setup 0.068,depth sort 0.046,emit 0.200,tile sort 0.113,blend 0.593
+version,splat_rows_32
+ref,playroom,4k,0,psnr 93.8 dB,max step 1,differing 0.3642 %
+ref,playroom,4k,28,psnr 95.3 dB,max step 1,differing 0.2856 %
+splat,playroom,4k,3840x2528,29,1.090,0.829,1.423
+stages,playroom,4k,entries 5.27M,cull 0.059,setup 0.071,depth sort 0.046,emit 0.207,tile sort 0.114,blend 0.593

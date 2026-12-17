@@ -1,0 +1,59 @@
+<section id="o2" lang="zh-Hant">
+<h2>優化 2：怎麼知道碰到哪幾塊</h2>
+<p class="pin " style="left:128px;top:196px;width:1664px;">產生配對時多存一個 <b>4-bit 遮罩</b>：第 n 個 bit 是 1，代表碰到第 n 塊。每個 warp 只看自己的 bit。</p>
+<svg class="pin" width="1664" height="450" viewBox="0 0 1664 450" aria-label="一個 tile 內的三個橢圓，箭頭指向遮罩與各 warp 的工作" style="left:128px;top:352px;width:1664px;height:450px;"><rect x="0.0" y="0.0" width="450.0" height="450.0" fill="#EEF2E6" /><path d="M55.2,62.4L59.7,62.5L64.6,63.0L69.9,63.9L75.5,65.0L81.4,66.5L87.6,68.3L94.0,70.4L100.6,72.8L107.4,75.5L114.3,78.4L121.3,81.5L128.3,84.9L135.3,88.5L142.2,92.2L149.0,96.1L155.7,100.1L162.2,104.2L168.5,108.5L174.5,112.7L180.3,117.0L185.6,121.3L190.7,125.5L195.3,129.8L199.5,133.9L203.2,137.9L206.5,141.8L209.2,145.5L211.5,149.1L213.2,152.5L214.4,155.6L215.0,158.5L215.1,161.2L214.7,163.6L213.7,165.7L212.1,167.5L210.1,169.0L207.5,170.1L204.4,171.0L200.8,171.5L196.8,171.6L196.8,171.6L192.3,171.5L187.4,171.0L182.1,170.1L176.5,169.0L170.6,167.5L164.4,165.7L158.0,163.6L151.4,161.2L144.6,158.5L137.7,155.6L130.7,152.5L123.7,149.1L116.7,145.5L109.8,141.8L103.0,137.9L96.3,133.9L89.8,129.8L83.5,125.5L77.5,121.3L71.7,117.0L66.4,112.7L61.3,108.5L56.7,104.2L52.5,100.1L48.8,96.1L45.5,92.2L42.8,88.5L40.5,84.9L38.8,81.5L37.6,78.4L37.0,75.5L36.9,72.8L37.3,70.4L38.3,68.3L39.9,66.5L41.9,65.0L44.5,63.9L47.6,63.0L51.2,62.5L55.2,62.4Z" fill="#257DE0" fill-opacity=".5" stroke="#257DE0" stroke-width="3"/><path d="M333.5,6.1L336.4,6.5L339.3,7.7L342.3,9.6L345.3,12.4L348.3,15.9L351.3,20.1L354.3,25.1L357.3,30.7L360.2,37.0L363.0,43.8L365.7,51.3L368.4,59.2L370.9,67.6L373.2,76.5L375.4,85.7L377.5,95.2L379.3,104.9L381.0,114.8L382.4,124.9L383.7,135.0L384.7,145.1L385.5,155.2L386.1,165.1L386.4,174.8L386.5,184.3L386.4,193.5L386.0,202.4L385.4,210.8L384.5,218.7L383.5,226.2L382.2,233.0L380.7,239.3L379.0,244.9L377.1,249.9L375.0,254.1L372.8,257.6L370.4,260.4L367.9,262.3L365.2,263.5L362.5,263.9L362.5,263.9L359.6,263.5L356.7,262.3L353.7,260.4L350.7,257.6L347.7,254.1L344.7,249.9L341.7,244.9L338.7,239.3L335.8,233.0L333.0,226.2L330.3,218.7L327.6,210.8L325.1,202.4L322.8,193.5L320.6,184.3L318.5,174.8L316.7,165.1L315.0,155.2L313.6,145.1L312.3,135.0L311.3,124.9L310.5,114.8L309.9,104.9L309.6,95.2L309.5,85.7L309.6,76.5L310.0,67.6L310.6,59.2L311.5,51.3L312.5,43.8L313.8,37.0L315.3,30.7L317.0,25.1L318.9,20.1L321.0,15.9L323.2,12.4L325.6,9.6L328.1,7.7L330.8,6.5L333.5,6.1Z" fill="#E2631C" fill-opacity=".5" stroke="#E2631C" stroke-width="3"/><path d="M321.9,303.3L334.8,303.5L346.9,303.9L358.3,304.6L368.9,305.5L378.6,306.7L387.3,308.2L395.1,309.9L401.8,311.9L407.4,314.0L411.8,316.4L415.2,319.0L417.3,321.7L418.3,324.7L418.1,327.7L416.7,330.9L414.1,334.2L410.3,337.6L405.4,341.0L399.4,344.5L392.3,348.0L384.2,351.5L375.1,355.0L365.1,358.4L354.2,361.8L342.5,365.1L330.1,368.3L317.0,371.3L303.4,374.3L289.3,377.0L274.8,379.6L259.9,382.0L244.9,384.1L229.8,386.1L214.6,387.8L199.5,389.3L184.5,390.5L169.8,391.4L155.4,392.1L141.5,392.5L128.1,392.7L128.1,392.7L115.2,392.5L103.1,392.1L91.7,391.4L81.1,390.5L71.4,389.3L62.7,387.8L54.9,386.1L48.2,384.1L42.6,382.0L38.2,379.6L34.8,377.0L32.7,374.3L31.7,371.3L31.9,368.3L33.3,365.1L35.9,361.8L39.7,358.4L44.6,355.0L50.6,351.5L57.7,348.0L65.8,344.5L74.9,341.0L84.9,337.6L95.8,334.2L107.5,330.9L119.9,327.7L133.0,324.7L146.6,321.7L160.7,319.0L175.2,316.4L190.1,314.0L205.1,311.9L220.2,309.9L235.4,308.2L250.5,306.7L265.5,305.5L280.2,304.6L294.6,303.9L308.5,303.5L321.9,303.3Z" fill="#3F9B5B" fill-opacity=".5" stroke="#3F9B5B" stroke-width="3"/><path d="M225 0V450M0 225H450" stroke="#18200F" stroke-width="3" stroke-dasharray="12 8"/><rect x="2" y="2" width="446" height="446" fill="none" stroke="#18200F" stroke-width="4"/><line x1="490" y1="225" x2="570.0" y2="225.0" stroke="#5B6550" stroke-width="3"/><polygon points="580,225 565.6,218.0 565.6,232.0" fill="#5B6550"/><line x1="1010" y1="225" x2="1090.0" y2="225.0" stroke="#5B6550" stroke-width="3"/><polygon points="1100,225 1085.6,218.0 1085.6,232.0" fill="#5B6550"/></svg>
+<p class="lab strong c" style="left:234.0px;top:452.0px;width:40px;">A</p>
+<p class="lab strong c" style="left:456.0px;top:470.0px;width:40px;">B</p>
+<p class="lab strong c" style="left:383.0px;top:677.0px;width:40px;">C</p>
+<p class="lab mute" style="left:142px;top:360px;width:40px;">0</p>
+<p class="lab mute r" style="left:524px;top:360px;width:40px;">1</p>
+<p class="lab mute" style="left:142px;top:760px;width:40px;">2</p>
+<p class="lab mute r" style="left:524px;top:760px;width:40px;">3</p>
+<p class="lab mute c" style="left:808.0px;top:364px;width:60px;">0</p>
+<p class="lab mute c" style="left:884.0px;top:364px;width:60px;">1</p>
+<p class="lab mute c" style="left:960.0px;top:364px;width:60px;">2</p>
+<p class="lab mute c" style="left:1036.0px;top:364px;width:60px;">3</p>
+<p class="lab strong" style="left:740px;top:316px;width:120px;">遮罩</p>
+<p class="lab strong" style="left:754px;top:428px;width:40px;">A</p>
+<p class="lab strong c on" style="left:804px;top:414px;width:68px;line-height:62px;border-radius:8px;background:#257DE0;">1</p>
+<p class="lab strong c" style="left:880px;top:414px;width:68px;line-height:62px;border-radius:8px;background:#EEF2E6;">0</p>
+<p class="lab strong c" style="left:956px;top:414px;width:68px;line-height:62px;border-radius:8px;background:#EEF2E6;">0</p>
+<p class="lab strong c" style="left:1032px;top:414px;width:68px;line-height:62px;border-radius:8px;background:#EEF2E6;">0</p>
+<p class="lab strong" style="left:754px;top:514px;width:40px;">B</p>
+<p class="lab strong c" style="left:804px;top:500px;width:68px;line-height:62px;border-radius:8px;background:#EEF2E6;">0</p>
+<p class="lab strong c on" style="left:880px;top:500px;width:68px;line-height:62px;border-radius:8px;background:#E2631C;">1</p>
+<p class="lab strong c" style="left:956px;top:500px;width:68px;line-height:62px;border-radius:8px;background:#EEF2E6;">0</p>
+<p class="lab strong c on" style="left:1032px;top:500px;width:68px;line-height:62px;border-radius:8px;background:#E2631C;">1</p>
+<p class="lab strong" style="left:754px;top:600px;width:40px;">C</p>
+<p class="lab strong c" style="left:804px;top:586px;width:68px;line-height:62px;border-radius:8px;background:#EEF2E6;">0</p>
+<p class="lab strong c" style="left:880px;top:586px;width:68px;line-height:62px;border-radius:8px;background:#EEF2E6;">0</p>
+<p class="lab strong c on" style="left:956px;top:586px;width:68px;line-height:62px;border-radius:8px;background:#3F9B5B;">1</p>
+<p class="lab strong c on" style="left:1032px;top:586px;width:68px;line-height:62px;border-radius:8px;background:#3F9B5B;">1</p>
+<p class="lab strong" style="left:1262px;top:316px;width:300px;">每個 warp 要算的橢圓</p>
+<p class="lab mute" style="left:1262px;top:378px;width:110px;">warp 0</p>
+<p class="lab strong c on" style="left:1384px;top:364px;width:68px;line-height:62px;border-radius:8px;background:#257DE0;">A</p>
+<p class="lab mute" style="left:1262px;top:458px;width:110px;">warp 1</p>
+<p class="lab strong c on" style="left:1384px;top:444px;width:68px;line-height:62px;border-radius:8px;background:#E2631C;">B</p>
+<p class="lab mute" style="left:1262px;top:538px;width:110px;">warp 2</p>
+<p class="lab strong c on" style="left:1384px;top:524px;width:68px;line-height:62px;border-radius:8px;background:#3F9B5B;">C</p>
+<p class="lab mute" style="left:1262px;top:618px;width:110px;">warp 3</p>
+<p class="lab strong c on" style="left:1384px;top:604px;width:68px;line-height:62px;border-radius:8px;background:#E2631C;">B</p>
+<p class="lab strong c on" style="left:1464px;top:604px;width:68px;line-height:62px;border-radius:8px;background:#3F9B5B;">C</p>
+<p class="lab strong" style="left:1262px;top:706px;width:400px;font-size:30px;">12 次計算 → 5 次</p>
+<div class="box" style="left:128px;top:872px;width:1664px;height:124px;"></div>
+<p class="big" style="left:160px;top:884px;width:300px;font-size:76px;">−12%</p>
+<p class="lab mute" style="left:470px;top:892px;width:110px;">加入前</p>
+<p class="lab mute" style="left:470px;top:942px;width:110px;">加入後</p>
+<div class="pin" style="left:590px;top:894px;width:880.0px;height:32px;background:#A9B09F;border-radius:0 5px 5px 0;"></div>
+<p class="lab strong" style="left:1482.0px;top:893.0px;width:143.4px;">2.56 ms</p>
+<div class="pin" style="left:590px;top:944px;width:778.5px;height:32px;background:#257DE0;border-radius:0 5px 5px 0;"></div>
+<p class="lab strong" style="left:1380.5px;top:943.0px;width:143.4px;">2.26 ms</p>
+<p class="lab strong on c" style="left:1672px;top:909px;width:92px;font-size:28px;line-height:50px;border-radius:8px;background:#2F7D48;">效果</p>
+<p class="lab mute r" style="left:1048px;top:126px;width:140px;font-size:24px;">改動的步驟</p>
+<p class="lab c mute" style="left:1202px;top:120px;width:110px;font-size:24px;line-height:46px;border-radius:8px;background:#D3DAC6;">Project</p>
+<p class="lab c strong on" style="left:1320px;top:120px;width:110px;font-size:24px;line-height:46px;border-radius:8px;background:#257DE0;">Emit</p>
+<p class="lab c mute" style="left:1438px;top:120px;width:110px;font-size:24px;line-height:46px;border-radius:8px;background:#D3DAC6;">Sort</p>
+<p class="lab c mute" style="left:1556px;top:120px;width:110px;font-size:24px;line-height:46px;border-radius:8px;background:#D3DAC6;">Ranges</p>
+<p class="lab c strong on" style="left:1674px;top:120px;width:110px;font-size:24px;line-height:46px;border-radius:8px;background:#257DE0;">Blend</p>
+<div class="pg"></div>
+</section>

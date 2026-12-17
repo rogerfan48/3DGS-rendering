@@ -1,0 +1,33 @@
+GPU-a25618af-0770-0868-43f9-5049ed763628
+official,truck,std,1600x892,32,3.160,2.738,3.997
+psnr,gsplat,truck,std,0,61.1
+psnr,gsplat,truck,std,10,60.4
+psnr,gsplat,truck,std,21,61.7
+psnr,gsplat,truck,std,31,60.2
+gsplat,truck,std,1600x892,32,1.947,1.660,2.634
+num_vertex = 2541226
+psnr,flashgs,truck,std,0,47.6
+psnr,flashgs,truck,std,10,47.7
+psnr,flashgs,truck,std,21,47.7
+psnr,flashgs,truck,std,31,47.3
+flashgs,truck,std,1600x892,32,1.217,0.780,2.397
+ref,truck,std,0,psnr 93.0 dB,max step 1,differing 0.3338 %
+ref,truck,std,10,psnr 92.9 dB,max step 1,differing 0.3736 %
+ref,truck,std,21,psnr 93.7 dB,max step 1,differing 0.3337 %
+ref,truck,std,31,psnr 93.2 dB,max step 1,differing 0.3711 %
+splat,truck,std,1600x892,32,0.698,0.510,0.991
+stages,truck,std,entries 2.43M,cull 0.068,setup 0.153,depth sort 0.055,emit 0.081,tile sort 0.064,blend 0.280
+2767 MHz, 50
+official,truck,4k,3840x2141,32,11.214,9.004,13.502
+psnr,gsplat,truck,4k,0,61.1
+psnr,gsplat,truck,4k,31,60.1
+gsplat,truck,4k,3840x2141,32,4.377,3.743,4.933
+num_vertex = 2541226
+psnr,flashgs,truck,4k,0,49.4
+psnr,flashgs,truck,4k,31,49.0
+flashgs,truck,4k,3840x2141,32,1.733,1.414,2.166
+ref,truck,4k,0,psnr 92.9 dB,max step 2,differing 0.3422 %
+ref,truck,4k,31,psnr 91.7 dB,max step 3,differing 0.3779 %
+splat,truck,4k,3840x2141,32,1.144,1.022,1.355
+stages,truck,4k,entries 6.54M,cull 0.068,setup 0.156,depth sort 0.056,emit 0.205,tile sort 0.138,blend 0.526
+2865 MHz, 50

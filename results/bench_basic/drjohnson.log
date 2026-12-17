@@ -1,0 +1,33 @@
+GPU-e4b05f12-16d4-caa3-77ac-4219babd6c49
+official,drjohnson,std,1332x876,33,3.234,1.488,6.916
+psnr,gsplat,drjohnson,std,0,66.4
+psnr,gsplat,drjohnson,std,11,64.7
+psnr,gsplat,drjohnson,std,21,70.6
+psnr,gsplat,drjohnson,std,32,68.3
+gsplat,drjohnson,std,1332x876,33,1.765,1.044,4.589
+num_vertex = 3405153
+psnr,flashgs,drjohnson,std,0,50.3
+psnr,flashgs,drjohnson,std,11,51.3
+psnr,flashgs,drjohnson,std,21,51.0
+psnr,flashgs,drjohnson,std,32,49.8
+flashgs,drjohnson,std,1332x876,33,1.050,0.358,3.772
+ref,drjohnson,std,0,psnr 106.9 dB,max step 1,differing 0.0049 %
+ref,drjohnson,std,11,psnr 109.8 dB,max step 1,differing 0.0041 %
+ref,drjohnson,std,21,psnr 109.4 dB,max step 1,differing 0.0038 %
+ref,drjohnson,std,32,psnr 106.8 dB,max step 1,differing 0.0064 %
+splat,drjohnson,std,1332x876,33,3.048,1.286,6.754
+stages,drjohnson,std,entries 6.64M,project 0.204,scan 0.032,emit 0.243,sort 0.576,ranges 0.027,blend 1.983
+2400 MHz, 47
+official,drjohnson,4k,3840x2525,33,14.719,6.910,23.099
+psnr,gsplat,drjohnson,4k,0,66.7
+psnr,gsplat,drjohnson,4k,32,67.6
+gsplat,drjohnson,4k,3840x2525,33,4.888,3.051,7.966
+num_vertex = 3405153
+psnr,flashgs,drjohnson,4k,0,51.4
+psnr,flashgs,drjohnson,4k,32,51.0
+flashgs,drjohnson,4k,3840x2525,33,1.694,0.917,3.958
+ref,drjohnson,4k,0,psnr 108.3 dB,max step 1,differing 0.0065 %
+ref,drjohnson,4k,32,psnr 105.8 dB,max step 2,differing 0.0082 %
+splat,drjohnson,4k,3840x2525,33,15.728,7.001,24.712
+stages,drjohnson,4k,entries 41.55M,project 0.221,scan 0.033,emit 1.673,sort 4.264,ranges 0.215,blend 9.318
+2415 MHz, 48

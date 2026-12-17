@@ -1,0 +1,12 @@
+<section id="end" lang="zh-Hant" class="deep" >
+<h2>結論</h2>
+<p class="big" style="left:128px;top:250px;width:680px;">10.6 → 1.2 ms</p>
+<p class="lab " style="left:128px;top:360px;width:680px;font-size:30px;">4K 影像，相對官方程式快 8.9 倍</p>
+<p class="big" style="left:832px;top:250px;width:460px;">1.44×</p>
+<p class="lab " style="left:832px;top:360px;width:460px;font-size:30px;">相對 FlashGS（CVPR 2025）</p>
+<p class="big" style="left:1312px;top:250px;width:480px;">91 dB</p>
+<p class="lab " style="left:1312px;top:360px;width:480px;font-size:30px;">與官方影像的最低 PSNR</p>
+<div class="pin" style="left:128px;top:462px;width:1664px;height:2px;background:#5C7A5C;"></div>
+<ol class="pin" style="left:128px;top:510px;width:1600px;"><li>先量出瓶頸：90% 以上的像素計算沒有貢獻。</li><li>精確計算橢圓邊界，直接刪掉這些計算，影像不變。</li><li>再處理排序、記憶體順序與負載平衡，讓剩下的工作更有效率。</li></ol>
+<div class="pg" id="e10-tkd2ga"></div>
+</section>

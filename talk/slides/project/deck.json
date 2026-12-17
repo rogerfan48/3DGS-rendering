@@ -1,0 +1,72 @@
+{
+  "v": 5,
+  "attachments": {},
+  "cover": "cover",
+  "createdOnFiles": {
+    "at": "2026-12-17T10:49:31Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "faces": {
+    "noto-sans-tc": {
+      "family": "Noto Sans TC",
+      "href": "https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;700;900&display=swap"
+    }
+  },
+  "format": {
+    "shared": [
+      "project/deck.css"
+    ],
+    "v": 1
+  },
+  "lists": "css",
+  "order": [
+    "cover",
+    "task",
+    "what",
+    "numbers",
+    "edge",
+    "pixel",
+    "why",
+    "tile",
+    "psnr",
+    "basic",
+    "waste",
+    "overview",
+    "o1a",
+    "o1b",
+    "o1c",
+    "o2a",
+    "o2",
+    "o3",
+    "o4a",
+    "o4",
+    "o5",
+    "o5b",
+    "o6",
+    "final",
+    "steps",
+    "stage",
+    "ablation",
+    "compare",
+    "quality",
+    "discuss",
+    "end"
+  ],
+  "sections": {
+    "s0": {
+      "description": "題目與背景",
+      "start": "cover"
+    },
+    "s1": {
+      "description": "瓶頸與六項優化",
+      "start": "waste"
+    },
+    "s2": {
+      "before": null,
+      "description": "結果與討論",
+      "start": "steps"
+    }
+  },
+  "title": "3D Gaussian Splatting 渲染加速"
+}

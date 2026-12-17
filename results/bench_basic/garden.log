@@ -1,0 +1,33 @@
+GPU-e4b05f12-16d4-caa3-77ac-4219babd6c49
+official,garden,std,1297x840,24,3.851,3.480,4.472
+psnr,gsplat,garden,std,0,64.8
+psnr,gsplat,garden,std,8,64.9
+psnr,gsplat,garden,std,15,63.7
+psnr,gsplat,garden,std,23,65.2
+gsplat,garden,std,1297x840,24,3.365,2.977,4.168
+num_vertex = 5834784
+psnr,flashgs,garden,std,0,46.7
+psnr,flashgs,garden,std,8,46.4
+psnr,flashgs,garden,std,15,45.3
+psnr,flashgs,garden,std,23,47.4
+flashgs,garden,std,1297x840,24,2.193,1.826,2.557
+ref,garden,std,0,psnr 98.3 dB,max step 1,differing 0.0336 %
+ref,garden,std,8,psnr 98.8 dB,max step 1,differing 0.0276 %
+ref,garden,std,15,psnr 99.9 dB,max step 1,differing 0.0280 %
+ref,garden,std,23,psnr 100.1 dB,max step 1,differing 0.0296 %
+splat,garden,std,1297x840,24,3.529,3.169,4.126
+stages,garden,std,entries 7.34M,project 0.567,scan 0.038,emit 0.201,sort 0.657,ranges 0.029,blend 2.044
+2400 MHz, 45
+official,garden,4k,3840x2488,24,12.010,10.411,13.983
+psnr,gsplat,garden,4k,0,65.5
+psnr,gsplat,garden,4k,23,65.9
+gsplat,garden,4k,3840x2488,24,6.411,5.752,7.038
+num_vertex = 5834784
+psnr,flashgs,garden,4k,0,49.7
+psnr,flashgs,garden,4k,23,50.5
+flashgs,garden,4k,3840x2488,24,2.618,2.332,2.975
+ref,garden,4k,0,psnr 96.7 dB,max step 3,differing 0.0608 %
+ref,garden,4k,23,psnr 97.8 dB,max step 1,differing 0.0552 %
+splat,garden,4k,3840x2488,24,12.423,10.656,14.592
+stages,garden,4k,entries 30.92M,project 0.588,scan 0.039,emit 1.338,sort 3.180,ranges 0.159,blend 7.121
+2415 MHz, 45

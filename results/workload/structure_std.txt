@@ -1,0 +1,8 @@
+Workload of the basic version, middle test view, paper resolution (tools/analysis/structure.cu, 2026-12-17)
+
+scene     Gaussians visible entries  list mean/max  pixel tests with an effect  entries touching their tile  8x8 blocks  4x4 blocks  read before the tile is opaque
+bonsai    1.24M     0.49M   4.72M    741 / 5601     9.7 %                       35 %                         19 %        13 %        81 %
+garden    5.83M     1.92M   7.46M    1716 / 7459    4.1 %                       46 %                         19 %        9 %         86 %
+truck     2.54M     1.00M   7.04M    1257 / 12498   6.1 %                       32 %                         16 %        10 %        84 %
+playroom  2.55M     0.18M   3.46M    841 / 3068     7.5 %                       26 %                         16 %        11 %        97 %
+bicycle   6.13M     1.55M   9.41M    2320 / 15954   2.8 %                       32 %                         13 %        7 %         97 %

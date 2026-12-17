@@ -1,0 +1,33 @@
+GPU-a25618af-0770-0868-43f9-5049ed763628
+official,bicycle,std,1237x822,25,4.552,4.066,5.341
+psnr,gsplat,bicycle,std,0,65.1
+psnr,gsplat,bicycle,std,8,67.8
+psnr,gsplat,bicycle,std,16,67.3
+psnr,gsplat,bicycle,std,24,68.6
+gsplat,bicycle,std,1237x822,25,2.971,2.297,3.737
+num_vertex = 6131954
+psnr,flashgs,bicycle,std,0,41.9
+psnr,flashgs,bicycle,std,8,47.4
+psnr,flashgs,bicycle,std,16,47.8
+psnr,flashgs,bicycle,std,24,42.3
+flashgs,bicycle,std,1237x822,25,2.180,1.547,3.338
+ref,bicycle,std,0,psnr 97.6 dB,max step 1,differing 0.0248 %
+ref,bicycle,std,8,psnr 99.7 dB,max step 1,differing 0.0256 %
+ref,bicycle,std,16,psnr 101.1 dB,max step 1,differing 0.0264 %
+ref,bicycle,std,24,psnr 98.3 dB,max step 2,differing 0.0247 %
+splat,bicycle,std,1237x822,25,4.298,3.790,5.020
+stages,bicycle,std,entries 8.63M,project 0.482,scan 0.037,emit 0.225,sort 0.807,ranges 0.035,blend 2.714
+2887 MHz, 46
+official,bicycle,4k,3840x2551,25,16.318,11.199,21.527
+psnr,gsplat,bicycle,4k,0,65.1
+psnr,gsplat,bicycle,4k,24,70.0
+gsplat,bicycle,4k,3840x2551,25,5.889,4.797,7.066
+num_vertex = 6131954
+psnr,flashgs,bicycle,4k,0,47.0
+psnr,flashgs,bicycle,4k,24,47.3
+flashgs,bicycle,4k,3840x2551,25,2.327,1.846,3.008
+ref,bicycle,4k,0,psnr 95.3 dB,max step 2,differing 0.0465 %
+ref,bicycle,4k,24,psnr 95.4 dB,max step 2,differing 0.0407 %
+splat,bicycle,4k,3840x2551,25,17.348,11.569,23.180
+stages,bicycle,4k,entries 48.09M,project 0.506,scan 0.040,emit 1.576,sort 4.933,ranges 0.237,blend 10.060
+2917 MHz, 48

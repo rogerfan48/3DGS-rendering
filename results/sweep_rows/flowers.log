@@ -1,0 +1,72 @@
+version,splat_rows_1
+ref,flowers,std,0,psnr 92.4 dB,max step 1,differing 0.4107 %
+ref,flowers,std,7,psnr 92.6 dB,max step 1,differing 0.4010 %
+ref,flowers,std,14,psnr 92.3 dB,max step 2,differing 0.4230 %
+ref,flowers,std,21,psnr 91.4 dB,max step 1,differing 0.4682 %
+splat,flowers,std,1256x828,22,0.839,0.679,0.976
+stages,flowers,std,entries 1.68M,cull 0.091,setup 0.175,depth sort 0.065,emit 0.133,tile sort 0.059,blend 0.318
+version,splat_rows_2
+ref,flowers,std,0,psnr 92.4 dB,max step 1,differing 0.4107 %
+ref,flowers,std,7,psnr 92.6 dB,max step 1,differing 0.4010 %
+ref,flowers,std,14,psnr 92.3 dB,max step 2,differing 0.4230 %
+ref,flowers,std,21,psnr 91.4 dB,max step 1,differing 0.4682 %
+splat,flowers,std,1256x828,22,0.780,0.636,0.918
+stages,flowers,std,entries 1.68M,cull 0.091,setup 0.167,depth sort 0.065,emit 0.081,tile sort 0.059,blend 0.319
+version,splat_rows_4
+ref,flowers,std,0,psnr 92.4 dB,max step 1,differing 0.4107 %
+ref,flowers,std,7,psnr 92.6 dB,max step 1,differing 0.4010 %
+ref,flowers,std,14,psnr 92.3 dB,max step 2,differing 0.4230 %
+ref,flowers,std,21,psnr 91.4 dB,max step 1,differing 0.4682 %
+splat,flowers,std,1256x828,22,0.775,0.628,0.885
+stages,flowers,std,entries 1.68M,cull 0.091,setup 0.167,depth sort 0.065,emit 0.079,tile sort 0.059,blend 0.319
+version,splat_rows_8
+ref,flowers,std,0,psnr 92.4 dB,max step 1,differing 0.4107 %
+ref,flowers,std,7,psnr 92.6 dB,max step 1,differing 0.4010 %
+ref,flowers,std,14,psnr 92.3 dB,max step 2,differing 0.4230 %
+ref,flowers,std,21,psnr 91.4 dB,max step 1,differing 0.4682 %
+splat,flowers,std,1256x828,22,0.775,0.629,0.887
+stages,flowers,std,entries 1.68M,cull 0.090,setup 0.167,depth sort 0.065,emit 0.076,tile sort 0.060,blend 0.323
+version,splat_rows_16
+ref,flowers,std,0,psnr 92.4 dB,max step 1,differing 0.4107 %
+ref,flowers,std,7,psnr 92.6 dB,max step 1,differing 0.4010 %
+ref,flowers,std,14,psnr 92.3 dB,max step 2,differing 0.4230 %
+ref,flowers,std,21,psnr 91.4 dB,max step 1,differing 0.4682 %
+splat,flowers,std,1256x828,22,0.775,0.625,0.900
+stages,flowers,std,entries 1.68M,cull 0.091,setup 0.168,depth sort 0.065,emit 0.076,tile sort 0.060,blend 0.320
+version,splat_rows_32
+ref,flowers,std,0,psnr 92.4 dB,max step 1,differing 0.4107 %
+ref,flowers,std,7,psnr 92.6 dB,max step 1,differing 0.4010 %
+ref,flowers,std,14,psnr 92.3 dB,max step 2,differing 0.4230 %
+ref,flowers,std,21,psnr 91.4 dB,max step 1,differing 0.4682 %
+splat,flowers,std,1256x828,22,0.779,0.638,0.905
+stages,flowers,std,entries 1.68M,cull 0.091,setup 0.169,depth sort 0.065,emit 0.081,tile sort 0.059,blend 0.319
+version,splat_rows_1
+ref,flowers,4k,0,psnr 91.8 dB,max step 2,differing 0.4260 %
+ref,flowers,4k,21,psnr 91.1 dB,max step 2,differing 0.4929 %
+splat,flowers,4k,3840x2531,22,1.128,1.006,1.243
+stages,flowers,4k,entries 4.37M,cull 0.091,setup 0.186,depth sort 0.066,emit 0.205,tile sort 0.112,blend 0.473
+version,splat_rows_2
+ref,flowers,4k,0,psnr 91.8 dB,max step 2,differing 0.4260 %
+ref,flowers,4k,21,psnr 91.1 dB,max step 2,differing 0.4929 %
+splat,flowers,4k,3840x2531,22,1.083,0.959,1.223
+stages,flowers,4k,entries 4.37M,cull 0.091,setup 0.172,depth sort 0.065,emit 0.176,tile sort 0.113,blend 0.474
+version,splat_rows_4
+ref,flowers,4k,0,psnr 91.8 dB,max step 2,differing 0.4260 %
+ref,flowers,4k,21,psnr 91.1 dB,max step 2,differing 0.4929 %
+splat,flowers,4k,3840x2531,22,1.088,0.950,1.242
+stages,flowers,4k,entries 4.37M,cull 0.091,setup 0.169,depth sort 0.065,emit 0.180,tile sort 0.113,blend 0.474
+version,splat_rows_8
+ref,flowers,4k,0,psnr 91.8 dB,max step 2,differing 0.4260 %
+ref,flowers,4k,21,psnr 91.1 dB,max step 2,differing 0.4929 %
+splat,flowers,4k,3840x2531,22,1.091,0.935,1.244
+stages,flowers,4k,entries 4.37M,cull 0.090,setup 0.169,depth sort 0.065,emit 0.185,tile sort 0.113,blend 0.473
+version,splat_rows_16
+ref,flowers,4k,0,psnr 91.8 dB,max step 2,differing 0.4260 %
+ref,flowers,4k,21,psnr 91.1 dB,max step 2,differing 0.4929 %
+splat,flowers,4k,3840x2531,22,1.099,0.966,1.250
+stages,flowers,4k,entries 4.37M,cull 0.091,setup 0.168,depth sort 0.065,emit 0.193,tile sort 0.113,blend 0.474
+version,splat_rows_32
+ref,flowers,4k,0,psnr 91.8 dB,max step 2,differing 0.4260 %
+ref,flowers,4k,21,psnr 91.1 dB,max step 2,differing 0.4929 %
+splat,flowers,4k,3840x2531,22,1.129,0.973,1.304
+stages,flowers,4k,entries 4.37M,cull 0.092,setup 0.172,depth sort 0.065,emit 0.218,tile sort 0.113,blend 0.475
