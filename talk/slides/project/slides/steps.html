@@ -56,6 +56,6 @@
 <p class="lab mute c" style="left:1465.3px;top:820px;width:100px;" id="e55-c9ljxw">8</p>
 <p class="lab mute c" style="left:1612.0px;top:820px;width:100px;" id="e56-c9ljxw">12</p>
 <p class="lab mute" style="left:984px;top:820px;width:100px;" id="e57-c9ljxw">ms</p>
-<p class="pin " style="width:1664px;bottom:128px;left:50%;transform:translateX(-50%)" id="e58-c9ljxw">論文解析度下，優化 3 需搭配優化 4、5 才有效果，因為依深度順序讀取會造成隨機存取。</p>
 <div class="pg" id="e59-c9ljxw"></div>
+<aside>論文解析度加入優化 3 時沒有變快：先按深度排序後，讀場景資料變成隨機存取，抵銷了省下的時間。優化 4 和 5 改善讀取順序後才有效果。</aside>
 </section>

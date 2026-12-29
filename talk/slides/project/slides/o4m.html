@@ -1,0 +1,70 @@
+<section id="o4m" lang="zh-Hant">
+<h2>優化 4：座標怎麼變成整數</h2>
+<p class="pin " style="left:128px;top:196px;width:1664px;">把 x 和 y 的 <b>bit 交錯排列</b>，就是這一格在 Morton 曲線上的編號。</p>
+<svg class="pin" width="1664" height="626" viewBox="0 0 1664 626" aria-label="4×4 的格子與 Morton 編號；x=2、y=1 的 bit 交錯後是 0110，也就是 6" style="left:128px;top:320px;width:1664px;height:626px;"><rect x="71.0" y="51.0" width="98.0" height="98.0" fill="#EEF2E6" /><rect x="71.0" y="151.0" width="98.0" height="98.0" fill="#EEF2E6" /><rect x="71.0" y="251.0" width="98.0" height="98.0" fill="#EEF2E6" /><rect x="71.0" y="351.0" width="98.0" height="98.0" fill="#EEF2E6" /><rect x="171.0" y="51.0" width="98.0" height="98.0" fill="#EEF2E6" /><rect x="171.0" y="151.0" width="98.0" height="98.0" fill="#EEF2E6" /><rect x="171.0" y="251.0" width="98.0" height="98.0" fill="#EEF2E6" /><rect x="171.0" y="351.0" width="98.0" height="98.0" fill="#EEF2E6" /><rect x="271.0" y="51.0" width="98.0" height="98.0" fill="#257DE0" /><rect x="271.0" y="151.0" width="98.0" height="98.0" fill="#257DE0" /><rect x="271.0" y="251.0" width="98.0" height="98.0" fill="#EEF2E6" /><rect x="271.0" y="351.0" width="98.0" height="98.0" fill="#EEF2E6" /><rect x="371.0" y="51.0" width="98.0" height="98.0" fill="#257DE0" /><rect x="371.0" y="151.0" width="98.0" height="98.0" fill="#257DE0" /><rect x="371.0" y="251.0" width="98.0" height="98.0" fill="#EEF2E6" /><rect x="371.0" y="351.0" width="98.0" height="98.0" fill="#EEF2E6" /><polyline points="128,110 228,110 128,210 228,210 328,110 428,110 328,210 428,210 128,310 228,310 128,410 228,410 328,310 428,310 328,410 428,410" fill="none" stroke="#E2631C" stroke-width="4" stroke-linejoin="round"/><rect x="270.0" y="150.0" width="100.0" height="100.0" fill="none" stroke="#18200F" stroke-width="5"/><rect x="1060.0" y="60.0" width="92.0" height="74.0" fill="#3F9B5B" rx="6" /><line x1="1106.0" y1="142.0" x2="1106.0" y2="329.0" stroke="#5B6550" stroke-width="3"/><polygon points="1106.0,338.0 1112.5,324.5 1099.5,324.5" fill="#5B6550"/><rect x="1300.0" y="60.0" width="92.0" height="74.0" fill="#3F9B5B" rx="6" /><line x1="1346.0" y1="142.0" x2="1346.0" y2="329.0" stroke="#5B6550" stroke-width="3"/><polygon points="1346.0,338.0 1352.5,324.5 1339.5,324.5" fill="#5B6550"/><rect x="940.0" y="170.0" width="92.0" height="74.0" fill="#C34F8A" rx="6" /><line x1="986.0" y1="252.0" x2="986.0" y2="329.0" stroke="#5B6550" stroke-width="3"/><polygon points="986.0,338.0 992.5,324.5 979.5,324.5" fill="#5B6550"/><rect x="1180.0" y="170.0" width="92.0" height="74.0" fill="#C34F8A" rx="6" /><line x1="1226.0" y1="252.0" x2="1226.0" y2="329.0" stroke="#5B6550" stroke-width="3"/><polygon points="1226.0,338.0 1232.5,324.5 1219.5,324.5" fill="#5B6550"/><rect x="940.0" y="348.0" width="92.0" height="74.0" fill="#C34F8A" rx="6" /><rect x="1060.0" y="348.0" width="92.0" height="74.0" fill="#3F9B5B" rx="6" /><rect x="1180.0" y="348.0" width="92.0" height="74.0" fill="#C34F8A" rx="6" /><rect x="1300.0" y="348.0" width="92.0" height="74.0" fill="#3F9B5B" rx="6" /><rect x="70.0" y="546.0" width="91.0" height="62.0" fill="#EEF2E6" /><rect x="165.0" y="546.0" width="91.0" height="62.0" fill="#EEF2E6" /><rect x="260.0" y="546.0" width="91.0" height="62.0" fill="#EEF2E6" /><rect x="355.0" y="546.0" width="91.0" height="62.0" fill="#EEF2E6" /><rect x="450.0" y="546.0" width="91.0" height="62.0" fill="#257DE0" /><rect x="545.0" y="546.0" width="91.0" height="62.0" fill="#257DE0" /><rect x="640.0" y="546.0" width="91.0" height="62.0" fill="#257DE0" stroke="#18200F" stroke-width="5"/><rect x="735.0" y="546.0" width="91.0" height="62.0" fill="#257DE0" /><rect x="830.0" y="546.0" width="91.0" height="62.0" fill="#EEF2E6" /><rect x="925.0" y="546.0" width="91.0" height="62.0" fill="#EEF2E6" /><rect x="1020.0" y="546.0" width="91.0" height="62.0" fill="#EEF2E6" /><rect x="1115.0" y="546.0" width="91.0" height="62.0" fill="#EEF2E6" /><rect x="1210.0" y="546.0" width="91.0" height="62.0" fill="#EEF2E6" /><rect x="1305.0" y="546.0" width="91.0" height="62.0" fill="#EEF2E6" /><rect x="1400.0" y="546.0" width="91.0" height="62.0" fill="#EEF2E6" /><rect x="1495.0" y="546.0" width="91.0" height="62.0" fill="#EEF2E6" /></svg>
+<p class="lab strong" style="left:210.0px;top:376.0px;width:60.0px;font-size:26px;line-height:34px;">0</p>
+<p class="lab strong" style="left:210.0px;top:476.0px;width:60.0px;font-size:26px;line-height:34px;">2</p>
+<p class="lab strong" style="left:210.0px;top:576.0px;width:60.0px;font-size:26px;line-height:34px;">8</p>
+<p class="lab strong" style="left:210.0px;top:676.0px;width:60.0px;font-size:26px;line-height:34px;">10</p>
+<p class="lab strong" style="left:310.0px;top:376.0px;width:60.0px;font-size:26px;line-height:34px;">1</p>
+<p class="lab strong" style="left:310.0px;top:476.0px;width:60.0px;font-size:26px;line-height:34px;">3</p>
+<p class="lab strong" style="left:310.0px;top:576.0px;width:60.0px;font-size:26px;line-height:34px;">9</p>
+<p class="lab strong" style="left:310.0px;top:676.0px;width:60.0px;font-size:26px;line-height:34px;">11</p>
+<p class="lab strong on" style="left:410.0px;top:376.0px;width:60.0px;font-size:26px;line-height:34px;">4</p>
+<p class="lab strong on" style="left:410.0px;top:476.0px;width:60.0px;font-size:26px;line-height:34px;">6</p>
+<p class="lab strong" style="left:410.0px;top:576.0px;width:60.0px;font-size:26px;line-height:34px;">12</p>
+<p class="lab strong" style="left:410.0px;top:676.0px;width:60.0px;font-size:26px;line-height:34px;">14</p>
+<p class="lab strong on" style="left:510.0px;top:376.0px;width:60.0px;font-size:26px;line-height:34px;">5</p>
+<p class="lab strong on" style="left:510.0px;top:476.0px;width:60.0px;font-size:26px;line-height:34px;">7</p>
+<p class="lab strong" style="left:510.0px;top:576.0px;width:60.0px;font-size:26px;line-height:34px;">13</p>
+<p class="lab strong" style="left:510.0px;top:676.0px;width:60.0px;font-size:26px;line-height:34px;">15</p>
+<p class="lab  mute c" style="left:218.0px;top:326.0px;width:60.0px;font-size:26px;line-height:34px;">0</p>
+<p class="lab  mute c" style="left:140.0px;top:402.0px;width:60.0px;font-size:26px;line-height:34px;">0</p>
+<p class="lab  mute c" style="left:318.0px;top:326.0px;width:60.0px;font-size:26px;line-height:34px;">1</p>
+<p class="lab  mute c" style="left:140.0px;top:502.0px;width:60.0px;font-size:26px;line-height:34px;">1</p>
+<p class="lab  mute c" style="left:418.0px;top:326.0px;width:60.0px;font-size:26px;line-height:34px;">2</p>
+<p class="lab  mute c" style="left:140.0px;top:602.0px;width:60.0px;font-size:26px;line-height:34px;">2</p>
+<p class="lab  mute c" style="left:518.0px;top:326.0px;width:60.0px;font-size:26px;line-height:34px;">3</p>
+<p class="lab  mute c" style="left:140.0px;top:702.0px;width:60.0px;font-size:26px;line-height:34px;">3</p>
+<p class="lab strong c" style="left:592.0px;top:326.0px;width:60.0px;font-size:26px;line-height:34px;">x</p>
+<p class="lab strong c" style="left:140.0px;top:774.0px;width:60.0px;font-size:26px;line-height:34px;">y</p>
+<p class="lab strong r" style="left:912.1px;top:398.0px;width:115.9px;font-size:34px;line-height:44px;">x = 2</p>
+<p class="lab strong on c" style="left:1188.0px;top:393.6px;width:92.0px;font-size:36px;line-height:47px;">1</p>
+<p class="lab strong on c" style="left:1428.0px;top:393.6px;width:92.0px;font-size:36px;line-height:47px;">0</p>
+<p class="lab strong r" style="left:912.1px;top:508.0px;width:115.9px;font-size:34px;line-height:44px;">y = 1</p>
+<p class="lab strong on c" style="left:1068.0px;top:503.6px;width:92.0px;font-size:36px;line-height:47px;">0</p>
+<p class="lab strong on c" style="left:1308.0px;top:503.6px;width:92.0px;font-size:36px;line-height:47px;">1</p>
+<p class="lab strong r" style="left:953.2px;top:686.0px;width:74.8px;font-size:34px;line-height:44px;">整數</p>
+<p class="lab strong on c" style="left:1068.0px;top:681.6px;width:92.0px;font-size:36px;line-height:47px;">0</p>
+<p class="lab strong on c" style="left:1188.0px;top:681.6px;width:92.0px;font-size:36px;line-height:47px;">1</p>
+<p class="lab strong on c" style="left:1308.0px;top:681.6px;width:92.0px;font-size:36px;line-height:47px;">1</p>
+<p class="lab strong on c" style="left:1428.0px;top:681.6px;width:92.0px;font-size:36px;line-height:47px;">0</p>
+<p class="lab strong" style="left:1554.0px;top:682.0px;width:81.8px;font-size:40px;line-height:52px;">= 6</p>
+<p class="lab  mute" style="left:198.0px;top:820.0px;width:228.8px;font-size:26px;line-height:34px;">在記憶體中的順序</p>
+<p class="lab strong c" style="left:213.0px;top:879.0px;width:60.0px;font-size:26px;line-height:34px;">0</p>
+<p class="lab strong c" style="left:308.0px;top:879.0px;width:60.0px;font-size:26px;line-height:34px;">1</p>
+<p class="lab strong c" style="left:403.0px;top:879.0px;width:60.0px;font-size:26px;line-height:34px;">2</p>
+<p class="lab strong c" style="left:498.0px;top:879.0px;width:60.0px;font-size:26px;line-height:34px;">3</p>
+<p class="lab strong on c" style="left:593.0px;top:879.0px;width:60.0px;font-size:26px;line-height:34px;">4</p>
+<p class="lab strong on c" style="left:688.0px;top:879.0px;width:60.0px;font-size:26px;line-height:34px;">5</p>
+<p class="lab strong on c" style="left:783.0px;top:879.0px;width:60.0px;font-size:26px;line-height:34px;">6</p>
+<p class="lab strong on c" style="left:878.0px;top:879.0px;width:60.0px;font-size:26px;line-height:34px;">7</p>
+<p class="lab strong c" style="left:973.0px;top:879.0px;width:60.0px;font-size:26px;line-height:34px;">8</p>
+<p class="lab strong c" style="left:1068.0px;top:879.0px;width:60.0px;font-size:26px;line-height:34px;">9</p>
+<p class="lab strong c" style="left:1163.0px;top:879.0px;width:60.0px;font-size:26px;line-height:34px;">10</p>
+<p class="lab strong c" style="left:1258.0px;top:879.0px;width:60.0px;font-size:26px;line-height:34px;">11</p>
+<p class="lab strong c" style="left:1353.0px;top:879.0px;width:60.0px;font-size:26px;line-height:34px;">12</p>
+<p class="lab strong c" style="left:1448.0px;top:879.0px;width:60.0px;font-size:26px;line-height:34px;">13</p>
+<p class="lab strong c" style="left:1543.0px;top:879.0px;width:60.0px;font-size:26px;line-height:34px;">14</p>
+<p class="lab strong c" style="left:1638.0px;top:879.0px;width:60.0px;font-size:26px;line-height:34px;">15</p>
+<p class="lab mute r" style="left:1048px;top:126px;width:140px;font-size:24px;">改動的步驟</p>
+<p class="lab c strong on" style="left:1202px;top:120px;width:110px;font-size:24px;line-height:46px;border-radius:8px;background:#257DE0;">Project</p>
+<p class="lab c mute" style="left:1320px;top:120px;width:110px;font-size:24px;line-height:46px;border-radius:8px;background:#D3DAC6;">Emit</p>
+<p class="lab c mute" style="left:1438px;top:120px;width:110px;font-size:24px;line-height:46px;border-radius:8px;background:#D3DAC6;">Sort</p>
+<p class="lab c mute" style="left:1556px;top:120px;width:110px;font-size:24px;line-height:46px;border-radius:8px;background:#D3DAC6;">Ranges</p>
+<p class="lab c mute" style="left:1674px;top:120px;width:110px;font-size:24px;line-height:46px;border-radius:8px;background:#D3DAC6;">Blend</p>
+<div class="pg"></div>
+<aside>藍色 2×2 的四格，編號是連續的 4 到 7，存在一起。
+實際場景是 3D：x、y、z 各取 20 個 bit 交錯，得到 60-bit 整數，載入時照它排序一次。
+只是盡量相近：跨過大格的邊界時，相鄰兩格的編號可能差很多。</aside>
+</section>

@@ -39,7 +39,7 @@
 <p class="lab mute" style="left:1262px;top:618px;width:110px;">warp 3</p>
 <p class="lab strong c on" style="left:1384px;top:604px;width:68px;line-height:62px;border-radius:8px;background:#E2631C;">B</p>
 <p class="lab strong c on" style="left:1464px;top:604px;width:68px;line-height:62px;border-radius:8px;background:#3F9B5B;">C</p>
-<p class="lab strong" style="left:1262px;top:706px;width:400px;font-size:30px;">12 次計算 → 5 次</p>
+<p class="lab strong" style="left:1262px;top:706px;width:500px;font-size:30px;">要算的 8×8 子區塊：12 → 5</p>
 <div class="box" style="left:128px;top:872px;width:1664px;height:124px;"></div>
 <p class="big" style="left:160px;top:884px;width:300px;font-size:76px;">−12%</p>
 <p class="lab mute" style="left:470px;top:892px;width:110px;">加入前</p>
@@ -56,4 +56,7 @@
 <p class="lab c mute" style="left:1556px;top:120px;width:110px;font-size:24px;line-height:46px;border-radius:8px;background:#D3DAC6;">Ranges</p>
 <p class="lab c strong on" style="left:1674px;top:120px;width:110px;font-size:24px;line-height:46px;border-radius:8px;background:#257DE0;">Blend</p>
 <div class="pg"></div>
+<aside>3 個橢圓 × 4 塊 = 12 塊，有遮罩只算 5 塊，每塊 64 個像素：768 次像素計算減為 320 次。
+遮罩每筆配對只在 Emit 算一次，放在原本 32-bit 整數的空位。4K 實測：Emit 多 0.18 ms，Blend 少 0.51 ms。
+和優化 6 的差別：優化 2 是整塊跳過，優化 6 是塊內 64 個像素不用 if。</aside>
 </section>

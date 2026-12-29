@@ -49,10 +49,11 @@ def code(path, start, end):
 T = open("template.html").read()
 T = T.replace("/*DATA*/", json.dumps(D))
 T = T.replace("{{columns}}", code("splat.cuh", "HD bool columns(", "return x0 <= x1;\n}"))
+T = T.replace("{{order}}", code("scene.cc", "for (int rank = 0; rank < s.n; rank++)", "(3 * bit + axis);\n        }"))
 T = T.replace("{{tall}}", code("renderer.cu", "Outline o = broadcast(own, owner);\n        uint32_t its_slot", "before + count, 31);\n        }"))
 T = T.replace("{{blend}}", code("renderer.cu", "for (uint32_t bits = batch_mask[warp][word]", "through[k] -= weight;\n                }\n            }"))
 sys.path.insert(0, ".."); import figures as F
-M = {"numbers": (F.numbers, "58 個數字分成四組"), "boundary": (F.boundary, "橢球投影成邊緣漸淡的橢圓"), "split": (F.split, "一個 tile 分給 256 條 thread 或四個 warp"), "morton": (F.morton, "檔案順序與 Morton 順序"), "lists": (F.lists, "三種清單的分法"), "wait": (F.wait32, "一個 warp 等待大橢圓"), "rule": (F.rule, "小橢圓與大橢圓的分工"), "two": (F.twosteps, "一個 warp 分兩步執行"), "data": (F.data3, "三項資料與迴圈的改動"), "psnr": (F.psnr, "PSNR 的刻度"),
+M = {"numbers": (F.numbers, "58 個數字分成四組"), "boundary": (F.boundary, "橢球投影成邊緣漸淡的橢圓"), "split": (F.split, "一個 tile 分給 256 條 thread 或四個 warp"), "morton": (F.morton, "檔案順序與 Morton 順序"), "lists": (F.lists, "三種尋找的範圍：整張影像、每個像素、每個 tile"), "interleave": (F.interleave, "把 x 和 y 的 bit 交錯，得到 Morton 編號"), "wait": (F.wait32, "一個 warp 等待大橢圓"), "rule": (F.rule, "小橢圓與大橢圓的分工"), "two": (F.twosteps, "一個 warp 分兩步執行"), "data": (F.data3, "三項資料與迴圈的改動"), "psnr": (F.psnr, "PSNR 的刻度"),
      "tiles": (lambda: F.tiles('<image href="img/full.jpg" x="0" y="60" width="560" height="363" preserveAspectRatio="xMidYMid slice"/>'), "影像、tile 與配對")}
 for k, (f, alt) in M.items(): T = T.replace("{{fig:" + k + "}}", f().page(alt, 320 if k in ("wait", "rule") else 820))
 def steps(L):

@@ -40,7 +40,8 @@ The image is cut into tiles of 16x16 pixels, as in the official renderer.
    ends come from a quadratic equation; no tile is tested. The removed entries are zero by definition, so the image does not change.
 2. **8x8 blocks** (`RowSpan::blocks`, `blend_kernel`). The same formula on half rows tells which of the four blocks of a tile are reached.
 3. **Sort before duplicating** (`rank_kernel`, `emit_kernel`). Depth is sorted once per Gaussian instead of once per entry.
-4. **Morton order** (`sort_by_position` in `src/scene.cc`). Gaussians that are close in space are stored together, once at load time.
+4. **Morton order** (`sort_by_position` in `src/scene.cc`). A Morton curve is a space-filling curve: interleaving the bits of x, y
+   and z gives one integer, and Gaussians that are close in space mostly get close integers. They are stored in that order, once at load time.
 5. **Load balance** (`count_tiles`, `emit_kernel`). A thread handles an ellipse of up to 4 tile rows alone. A taller one is shared by the 32 threads of
    the warp, one row each, after all small ones are done. The threshold was measured (`results/sweep_rows`).
 6. **Less data, no branches** (`HalfSh`, `certainly_outside`, `blend_kernel`). Colour coefficients in half precision, the early test of Cull, and an

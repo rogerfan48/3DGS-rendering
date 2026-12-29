@@ -180,6 +180,25 @@ def morton():
         f.t(X+200, 0, ("檔案原本的順序", "Morton 順序")[p], "c", "strong", 0, 30); f.t(sx, 474, "在記憶體中的位置", "l", "", 1); f.t(sx+704, 576, ("需要的資料散在各處", "需要的資料集中成幾段")[p], "r", "strong", 0, 27)
     f.t(846, 130, "藍框", "c", "strong"); f.t(846, 166, "相機看到的範圍", "c", "", 1); f.t(846, 246, "橘線", "c", "strong"); f.t(846, 282, "儲存的先後順序", "c", "", 1); return f
 
+def interleave():                           # the Morton index of a cell: the bits of x and y in turn
+    f = Fig(1664, 626); s = 100; X, Y = 70, 50; code = lambda x, y: sum(((x >> b & 1) << 2*b) | ((y >> b & 1) << 2*b+1) for b in range(2)); at = {code(x, y): (x, y) for x in range(4) for y in range(4)}; near = range(4, 8)
+    for k, (x, y) in at.items(): f.r(X+x*s+1, Y+y*s+1, s-2, s-2, BLUE if k in near else SOFT)
+    f.g += f'<polyline points="{" ".join(f"{X+x*s+58},{Y+y*s+60}" for k, (x, y) in sorted(at.items()))}" fill="none" stroke="{ORANGE}" stroke-width="4" stroke-linejoin="round"/>'
+    f.r(X+2*s, Y+s, s, s, "none", f'stroke="{INK}" stroke-width="5"')
+    for k, (x, y) in at.items(): f.t(X+x*s+12, Y+y*s+6, str(k), "l", "strong on" if k in near else "strong", 0, 26)
+    for i in range(4): f.t(X+i*s+s/2, 6, str(i), "c", "", 1, 26); f.t(X-28, Y+i*s+32, str(i), "c", "", 1, 26)
+    f.t(X+4*s+24, 6, "x", "c", "strong", 0, 26); f.t(X-28, Y+4*s+4, "y", "c", "strong", 0, 26)
+    w, g, B = 92, 28, 940; col = lambda i: B+i*(w+g)
+    for y, n, c, bits in ((60, "x = 2", GREEN, ((1, 1), (3, 0))), (170, "y = 1", PINK, ((0, 0), (2, 1)))):
+        f.t(B-40, y+18, n, "r", "strong", 0, 34)
+        for i, b in bits: f.cell(col(i), y, w, 74, c, str(b), 36); f.a(col(i)+w/2, y+82, col(i)+w/2, 338)
+    f.t(B-40, 366, "整數", "r", "strong", 0, 34)
+    for i, b in enumerate((0, 1, 1, 0)): f.cell(col(i), 348, w, 74, (PINK, GREEN)[i % 2], str(b), 36)
+    f.t(col(4)+6, 362, "= 6", "l", "strong", 0, 40)
+    f.t(X, 500, "在記憶體中的順序", "l", "", 1)
+    for k in range(16): f.r(X+k*95, 546, 91, 62, BLUE if k in near else SOFT, f'stroke="{INK}" stroke-width="5"' if k == 6 else ""); f.t(X+k*95+45, 559, str(k), "c", "strong on" if k in near else "strong", 0, 26)
+    return f
+
 def balance():
     f = Fig(1664, 500); C = [BLUE, TEAL, ORANGE, "#8B79E6"]; o = O(170, 235, -1.15, 62, 15, .6); s = 48
     for y in range(8):
@@ -213,15 +232,14 @@ def psnr(scale_only=False):
     return f
 
 W4 = [BLUE, TEAL, ORANGE, "#8B79E6"]
-def lists():                                # one list for the image, for every pixel, or for every tile
-    f = Fig(1664, 520)
-    for p, (n, a, b) in enumerate((("整張影像一份清單", "1 份清單", "每個像素都要檢查所有高斯球"), ("每個像素一份清單", "約 980 萬份清單", "太多，建立和排序都很慢"), ("每個 tile 一份清單", "約 38,000 份清單", "份數少，每份也短"))):
+def lists():                                # look for splats once for the image, for every pixel, or for every tile
+    f = Fig(1664, 420)
+    for p, (n, a) in enumerate((("整張影像一起找", "每個像素都要檢查全部高斯球"), ("每個像素各自找", "要分 980 萬組，太慢"), ("每個 tile 各自找", "只要分 38,000 組"))):
         x = 62+p*560; f.t(x+210, 0, n, "c", "strong", 0, 30); m = (1, 24, 6)[p]; w, h = 420/m, 280/(m*2//3 or 1)
         for i in range(m):
             for j in range(m*2//3 or 1): f.r(x+i*w+1, 60+j*h+1, w-2, h-2, "#CFE2F8" if p < 2 else "#8DBBF0")
         f.r(x, 60, 420, 280, "none", f'stroke="{BLUE if p == 2 else GREY}" stroke-width="{5 if p == 2 else 3}"')
-        f.t(x+210, 364, a, "c", "strong", 0, 34); f.t(x+210, 420, b, "c", "", 1, 27)
-        if p == 2: f.t(x+210, 466, "採用", "c", "strong", 0, 27)
+        f.t(x+210, 368, a, "c", "", 0, 30)
     return f
 def half(ours):                             # one tile in the basic version, or split among four warps
     f = Fig(700, 500); s = 26; X = 142; o = O(X+310, 130, .5, 22, 7, .6); n = [0]*4

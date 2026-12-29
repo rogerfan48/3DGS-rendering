@@ -74,6 +74,8 @@ Ours: PSNR >= 91.1 dB, largest 8-bit step 3, at most 0.50 % of values differ. Fl
 - Entries per frame: 31.9 M -> 6.1 M (4k), 6.4 M -> 2.1 M (std). Step 1 leaves the image bit-for-bit comparable: same PSNR digits in every view.
 - Step 3 alone does not pay at std: reading the scene in depth order is random access (setup 1.14 ms on garden). Step 4 and moving setup
   before the sort (step 5) fix that.
+- Step 2 at 4k (mean of 13 scenes, ms): the mask costs emit 0.25 -> 0.43, and saves blend 1.42 -> 0.91.
+- Step 5 at 4k: sharing tall splats saves emit 0.42 -> 0.19, reading in memory order saves setup 0.31 -> 0.21.
 - Step 4 changes the order of splats with exactly equal float depth (72 dB). Step 6 restores the file order for < 1 % of the time.
 - Within step 6 (4k, garden/truck/bonsai): early reject 0-1 %, half SH 3-7 %, one readback ~1 %, branch-free blend 6-7 %, wide loads 1-2 %, exp2 6 %.
 - Rejected: 16-bit tile keys (sort faster, emit slower, no net gain).
